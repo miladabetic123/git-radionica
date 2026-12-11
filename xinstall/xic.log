@@ -1,0 +1,179 @@
+2026-10-28 10:04:29,908 DEBUG: i.m:-1 - data\dynamic_resource_bundle.properties, does not exist
+2026-10-28 10:04:30,374 DEBUG: h.b:-1 - Starting to listen
+2026-10-28 10:04:30,658 WARN : i.a:-1 - Could not find icon: /data/images/xlnx_logo-16x16.png
+2026-10-31 16:22:32,300 DEBUG: i.m:-1 - data\dynamic_resource_bundle.properties, does not exist
+2026-10-31 16:22:32,591 DEBUG: h.b:-1 - Starting to listen
+2026-10-31 16:22:33,153 DEBUG: o.a:-1 - Info, could not find load notification history file: C:\Users\Mila\.Xilinx\registry\notifications.xml
+2026-10-31 16:22:34,648 DEBUG: p.a$a:-1 - Fetching notifications..
+2026-10-31 16:22:34,670 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\DocNav
+2026-10-31 16:22:34,673 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\DocNav\data\instRecord.dat
+2026-10-31 16:22:34,860 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:34,902 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:34,903 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:35,137 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:35,137 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:36,737 DEBUG: j.b:-1 - Could not auto detect proxy settings
+2026-10-31 16:22:36,737 DEBUG: j.b:-1 - XILINX_URL is set to  https://www.xilinx.com/direct/swhelp
+2026-10-31 16:22:36,743 DEBUG: j.b:-1 - Will download https://www.xilinx.com/direct/swhelp/installClientInfo.dat
+2026-10-31 16:22:36,744 DEBUG: j.l:-1 - Download to C:\Users\Mila\AppData\Local\Temp\1793460156737\installClientInfo.dat
+2026-10-31 16:22:36,744 DEBUG: j.l:-1 - File not exists or incomplete file C:\Users\Mila\AppData\Local\Temp\1793460156737\installClientInfo.dat,  deleting and starting download from scratch.
+2026-10-31 16:22:36,746 DEBUG: j.l:-1 - https download: https://www.xilinx.com/direct/swhelp/installClientInfo.dat
+2026-10-31 16:22:36,946 DEBUG: i.m:-1 - data\dynamic_resource_bundle.properties, does not exist
+2026-10-31 16:22:37,762 DEBUG: o.a:-1 - Info, could not find load notification history file: C:\Users\Mila\.Xilinx\registry\notifications.xml
+2026-10-31 16:22:38,880 DEBUG: p.a$a:-1 - Fetching notifications..
+2026-10-31 16:22:38,898 DEBUG: j.l:-1 - Successfully downloaded https://www.xilinx.com/direct/swhelp/installClientInfo.dat. Downloaded 1375 bytes, elapsedTime: 0:0:0:0
+2026-10-31 16:22:38,899 INFO : j.b:-1 - Internet connection validated, can connect to internet.
+2026-10-31 16:22:38,901 DEBUG: j.b:-1 - Loading install client info from: C:\Users\Mila\AppData\Local\Temp\1793460156737\installClientInfo.dat
+2026-10-31 16:22:38,913 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\DocNav
+2026-10-31 16:22:38,915 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\DocNav\data\instRecord.dat
+2026-10-31 16:22:38,976 DEBUG: o.a:-1 - Warning, coudl not load notification histroty file: C:\Users\Mila\.Xilinx\registry\notifications.xml
+2026-10-31 16:22:38,976 DEBUG: p.a$a:-1 - Fetching notifications..
+2026-10-31 16:22:38,977 DEBUG: p.a:-1 - Notification URL: https://www.xilinx.com/direct/swhelp/notifications.xml
+2026-10-31 16:22:39,123 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:39,159 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:39,160 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:39,190 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:39,190 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:39,635 DEBUG: i.m:-1 - data\dynamic_resource_bundle.properties, does not exist
+2026-10-31 16:22:39,783 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:39,785 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:39,816 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:39,816 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:39,831 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:39,831 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:39,860 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:39,862 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:40,273 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:40,276 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:40,308 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:40,308 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:40,724 DEBUG: j.b:-1 - Could not auto detect proxy settings
+2026-10-31 16:22:40,724 DEBUG: j.b:-1 - XILINX_URL is set to  https://www.xilinx.com/direct/swhelp
+2026-10-31 16:22:40,742 DEBUG: j.b:-1 - Will download https://www.xilinx.com/direct/swhelp/installClientInfo.dat
+2026-10-31 16:22:40,742 DEBUG: j.l:-1 - Download to C:\Users\Mila\AppData\Local\Temp\1793460160724\installClientInfo.dat
+2026-10-31 16:22:40,742 DEBUG: j.l:-1 - File not exists or incomplete file C:\Users\Mila\AppData\Local\Temp\1793460160724\installClientInfo.dat,  deleting and starting download from scratch.
+2026-10-31 16:22:40,748 DEBUG: j.l:-1 - https download: https://www.xilinx.com/direct/swhelp/installClientInfo.dat
+2026-10-31 16:22:41,435 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:41,436 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:41,684 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:42,080 DEBUG: p.a$a:-1 - Fetching notifications..
+2026-10-31 16:22:42,093 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\DocNav
+2026-10-31 16:22:42,094 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\DocNav\data\instRecord.dat
+2026-10-31 16:22:42,103 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:42,103 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:42,116 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:42,116 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:42,131 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:42,131 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:42,148 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:42,148 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:42,162 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:42,163 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:42,169 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:42,170 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:42,183 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:42,183 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:42,260 DEBUG: j.l:-1 - Successfully downloaded https://www.xilinx.com/direct/swhelp/installClientInfo.dat. Downloaded 1375 bytes, elapsedTime: 0:0:0:0
+2026-10-31 16:22:42,260 INFO : j.b:-1 - Internet connection validated, can connect to internet.
+2026-10-31 16:22:42,261 DEBUG: j.b:-1 - Loading install client info from: C:\Users\Mila\AppData\Local\Temp\1793460160724\installClientInfo.dat
+2026-10-31 16:22:42,342 DEBUG: p.a$a:-1 - Fetching notifications..
+2026-10-31 16:22:42,343 DEBUG: p.a:-1 - Notification URL: https://www.xilinx.com/direct/swhelp/notifications.xml
+2026-10-31 16:22:42,571 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:42,571 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:42,606 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:42,606 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:42,622 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:42,622 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:42,652 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:42,652 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:44,242 DEBUG: j.b:-1 - Could not auto detect proxy settings
+2026-10-31 16:22:44,274 DEBUG: j.b:-1 - XILINX_URL is set to  https://www.xilinx.com/direct/swhelp
+2026-10-31 16:22:44,274 DEBUG: j.b:-1 - Will download https://www.xilinx.com/direct/swhelp/installClientInfo.dat
+2026-10-31 16:22:44,274 DEBUG: j.l:-1 - Download to C:\Users\Mila\AppData\Local\Temp\1793460164242\installClientInfo.dat
+2026-10-31 16:22:44,274 DEBUG: j.l:-1 - File not exists or incomplete file C:\Users\Mila\AppData\Local\Temp\1793460164242\installClientInfo.dat,  deleting and starting download from scratch.
+2026-10-31 16:22:44,274 DEBUG: j.l:-1 - https download: https://www.xilinx.com/direct/swhelp/installClientInfo.dat
+2026-10-31 16:22:46,463 DEBUG: j.l:-1 - Successfully downloaded https://www.xilinx.com/direct/swhelp/installClientInfo.dat. Downloaded 1375 bytes, elapsedTime: 0:0:0:0
+2026-10-31 16:22:46,463 INFO : j.b:-1 - Internet connection validated, can connect to internet.
+2026-10-31 16:22:46,463 DEBUG: j.b:-1 - Loading install client info from: C:\Users\Mila\AppData\Local\Temp\1793460164242\installClientInfo.dat
+2026-10-31 16:22:46,584 DEBUG: p.a$a:-1 - Fetching notifications..
+2026-10-31 16:22:46,584 DEBUG: p.a:-1 - Notification URL: https://www.xilinx.com/direct/swhelp/notifications.xml
+2026-10-31 16:22:47,286 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:47,290 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:47,307 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:47,307 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:47,321 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:47,321 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:47,343 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:47,343 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:47,436 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:22:47,436 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:22:47,462 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:22:47,464 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:23:03,403 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:23:03,403 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:23:03,427 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:23:03,427 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:23:25,962 DEBUG: o.f:-1 - ARGSs passed to installer:  -DLOAD_64_NATIVE="true" -Djava.library.path="C:\Xilinx\xic\lib\win64.o;;C:\WINDOWS\system32;C:\WINDOWS\system32\wbem;C:\WINDOWS" -DOS_ARCH="64" -DDYNAMIC_LANGUAGE_BUNDLE="C:\Xilinx\xic\data"  -Dsun.java2d.d3d=false -XX:HeapDumpPath="C:\Users\Mila\.Xilinx\xinstall" -Dlogback.configurationFile=C:\Xilinx\xic\data\xic-logback.xml -DLOG_FILE_NAME=C:\Users\Mila/.Xilinx\xinstall\xic.log -DLOG_FILE=C:\Users\Mila\.Xilinx\xinstall\xic.log -DHAS_DYNAMIC_LANGUAGE_BUNDLE=false -Xmx1024m
+2026-10-31 16:23:25,969 DEBUG: o.f:-1 - Starting installer with folowing envs: {USERDOMAIN_ROAMINGPROFILE=DESKTOP-FFV8LS9, parent=C:\Xilinx\xic, PROCESSOR_LEVEL=6, SESSIONNAME=Console, ALLUSERSPROFILE=C:\ProgramData, PROCESSOR_ARCHITECTURE=AMD64, __COMPAT_LAYER=DetectorsAppHealth, PSModulePath=C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules, SystemDrive=C:, SSO_TOKEN=, USERNAME=Mila, ProgramFiles(x86)=C:\Program Files (x86), FPS_BROWSER_USER_PROFILE_STRING=Default, PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC, DriverData=C:\Windows\System32\Drivers\DriverData, EFC_8352_4126798990=1, XIL_PA_NO_MYVIVADO_OVERRIDE=1, EFC_8352_3789132940=1, ProgramData=C:\ProgramData, ProgramW6432=C:\Program Files, NATIVE_LIB_PATH=C:\Xilinx\xic\lib\win64.o;;C:\WINDOWS\system32;C:\WINDOWS\system32\wbem;C:\WINDOWS, HOMEPATH=\Users\Mila, PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 142 Stepping 12, GenuineIntel, ProgramFiles=C:\Program Files, PUBLIC=C:\Users\Public, windir=C:\WINDOWS, =::=::\, X_CLASS_PATH=C:\Xilinx\xic\lib\classes\commons-codec-1.11.jar;C:\Xilinx\xic\lib\classes\jaxb-api-2.3.1.jar;C:\Xilinx\xic\lib\classes\jaxb-core-2.3.0.1.jar;C:\Xilinx\xic\lib\classes\jaxb-impl-2.3.1.jar;C:\Xilinx\xic\lib\classes\json-simple-1.1.1.jar;C:\Xilinx\xic\lib\classes\httpclient-4.5.14.jar;C:\Xilinx\xic\lib\classes\httpcore-4.4.16.jar;C:\Xilinx\xic\lib\classes\commons-logging-1.2.jar;C:\Xilinx\xic\lib\classes\commons-cli-1.4.jar;C:\Xilinx\xic\lib\classes\xinstaller.jar;C:\Xilinx\xic\lib\classes\slf4j-api-1.7.32.jar;C:\Xilinx\xic\lib\classes\logback-core-1.2.8.jar;C:\Xilinx\xic\lib\classes\logback-classic-1.2.8.jar;C:\Xilinx\xic\lib\classes\sevenzipjbinding-AllWindows.jar;C:\Xilinx\xic\lib\classes\zip4j-2.11.5.jar, ZES_ENABLE_SYSMAN=1, LOCALAPPDATA=C:\Users\Mila\AppData\Local, ARGS=-DLOAD_64_NATIVE="true" -Djava.library.path_IGNORE="C:\Xilinx\xic\lib\win64.o;;C:\WINDOWS\system32;C:\WINDOWS\system32\wbem;C:\WINDOWS" -DOS_ARCH="64" -DDYNAMIC_LANGUAGE_BUNDLE_IGNORE_IGNORE="C:\Xilinx\xic\data"  -Dsun.java2d.d3d=false -XX:HeapDumpPath="C:\Users\Mila\.Xilinx\xinstall" -Dlogback.configurationFile=C:\Xilinx\xic\data\xic-logback.xml -DLOG_FILE_NAME=C:\Users\Mila/.Xilinx\xinstall\xic.log -DLOG_FILE=C:\Users\Mila\.Xilinx\xinstall\xic.log -DHAS_DYNAMIC_LANGUAGE_BUNDLE_IGNORE_IGNORE_IGNORE=false -Xmx1024m, USERDOMAIN=DESKTOP-FFV8LS9, XIC_JRE_LOCATION="C:\Xilinx\xic\tps\win64\jre21.0.1_12", FPS_BROWSER_APP_PROFILE_STRING=Internet Explorer, LOGONSERVER=\\DESKTOP-FFV8LS9, X_JAVA_HOME="C:\Xilinx\xic\tps\win64\jre21.0.1_12", ARCH=64, PROMPT=$P$G, EFC_8352_2946480783=1, LOAD_64_NATIVE=true, HAS_DYNAMIC_LANGUAGE_BUNDLE_IGNORE_IGNORE_IGNORE=false, EFC_8352_344590478=1, OneDrive=C:\Users\Mila\OneDrive, =C:=C:\Xilinx\xic, APPDATA=C:\Users\Mila\AppData\Roaming, root=C:\Xilinx\xic\bin\, CommonProgramFiles=C:\Program Files\Common Files, Path=C:\Xilinx\xic\lib\win64.o;;C:\WINDOWS\system32;C:\WINDOWS\system32\wbem;C:\WINDOWS, EFC_8352_2283032206=1, OS=Windows_NT, SSO_COOKIE_TOKEN=, COMPUTERNAME=DESKTOP-FFV8LS9, INSTALLER_ROOT_DIR=C:\Xilinx\.xinstall\Vivado_2024.1, USER_NAME=, PROCESSOR_REVISION=8e0c, CommonProgramW6432=C:\Program Files\Common Files, ComSpec=C:\WINDOWS\system32\cmd.exe, X_BATCH=0, SystemRoot=C:\WINDOWS, TEMP=C:\Users\Mila\AppData\Local\Temp, EFC_8352_1262719628=1, HOMEDRIVE=C:, USERPROFILE=C:\Users\Mila, TMP=C:\Users\Mila\AppData\Local\Temp, EFC_8352_1592913036=1, CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files, NUMBER_OF_PROCESSORS=8}
+2026-10-31 16:23:25,972 DEBUG: o.f:-1 - Starting installer with folowing args: [-XIC_JRE_LOCATION, "C:\Xilinx\xic\tps\win64\jre21.0.1_12", -SSO_COOKIE_TOKEN, , -LOAD_64_NATIVE, true, -XIC_INSTALLER_TEMP_DIR, C:\Xilinx\.xinstall\Vivado_2024.1]
+2026-10-31 16:23:25,972 DEBUG: o.f:-1 - Starting installer: "C:\Xilinx\.xinstall\Vivado_2024.1\xsetup"
+2026-10-31 16:23:31,787 DEBUG: o.f:-1 - Result from starting xilinx installer/updater: CmdResult [stdout=, stderr=, exitCode=0]
+2026-10-31 16:32:42,219 DEBUG: p.a$a:-1 - Fetching notifications..
+2026-10-31 16:32:43,484 DEBUG: p.a:-1 - Notification URL: https://www.xilinx.com/direct/swhelp/notifications.xml
+2026-10-31 16:32:44,714 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:32:44,714 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:32:44,791 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:32:44,794 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:32:44,818 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:32:44,818 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:32:44,859 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:32:44,862 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:33:04,922 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:33:04,922 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:33:04,930 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:33:04,930 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:24,242 DEBUG: i.m:-1 - data\dynamic_resource_bundle.properties, does not exist
+2026-10-31 16:34:24,513 DEBUG: h.b:-1 - Starting to listen
+2026-10-31 16:34:26,289 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:34:26,289 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:34:26,454 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:26,972 DEBUG: p.a$a:-1 - Fetching notifications..
+2026-10-31 16:34:26,987 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\DocNav
+2026-10-31 16:34:26,987 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\DocNav\data\instRecord.dat
+2026-10-31 16:34:26,999 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:27,000 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:27,014 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:34:27,015 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:34:27,028 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:27,029 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:27,041 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:34:27,042 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:34:27,055 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:27,056 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:27,063 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:34:27,064 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:34:27,079 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:27,079 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:28,559 DEBUG: j.b:-1 - Could not auto detect proxy settings
+2026-10-31 16:34:28,559 DEBUG: j.b:-1 - XILINX_URL is set to  https://www.xilinx.com/direct/swhelp
+2026-10-31 16:34:28,559 DEBUG: j.b:-1 - Will download https://www.xilinx.com/direct/swhelp/installClientInfo.dat
+2026-10-31 16:34:28,571 DEBUG: j.l:-1 - Download to C:\Users\Mila\AppData\Local\Temp\1793460868559\installClientInfo.dat
+2026-10-31 16:34:28,571 DEBUG: j.l:-1 - File not exists or incomplete file C:\Users\Mila\AppData\Local\Temp\1793460868559\installClientInfo.dat,  deleting and starting download from scratch.
+2026-10-31 16:34:28,571 DEBUG: j.l:-1 - https download: https://www.xilinx.com/direct/swhelp/installClientInfo.dat
+2026-10-31 16:34:30,076 DEBUG: j.l:-1 - Successfully downloaded https://www.xilinx.com/direct/swhelp/installClientInfo.dat. Downloaded 1375 bytes, elapsedTime: 0:0:0:0
+2026-10-31 16:34:30,076 INFO : j.b:-1 - Internet connection validated, can connect to internet.
+2026-10-31 16:34:30,076 DEBUG: j.b:-1 - Loading install client info from: C:\Users\Mila\AppData\Local\Temp\1793460868559\installClientInfo.dat
+2026-10-31 16:34:30,154 DEBUG: p.a$a:-1 - Fetching notifications..
+2026-10-31 16:34:30,154 DEBUG: p.a:-1 - Notification URL: https://www.xilinx.com/direct/swhelp/notifications.xml
+2026-10-31 16:34:32,273 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:34:32,273 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:34:32,295 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:32,295 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:32,298 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:34:32,298 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:34:32,312 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:32,312 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:32,340 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Get the installation record file from C:\Xilinx\.xinstall\Vivado_2024.1
+2026-10-31 16:34:32,342 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\data\instRecord.dat
+2026-10-31 16:34:32,352 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:34:32,352 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..

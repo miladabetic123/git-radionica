@@ -1,0 +1,477 @@
+2026-10-31 16:07:47,460 DEBUG: h.b:-1 - Starting to listen
+2026-10-31 16:07:47,469 DEBUG: i.m:-1 - data\dynamic_resource_bundle.properties, does not exist
+2026-10-31 16:07:47,506 DEBUG: com.xilinx.installer.data.IDataManager:-1 - Checking to see if Serialized IDATA_LOCATION_FROM_USER is set.
+2026-10-31 16:07:47,509 DEBUG: com.xilinx.installer.data.IDataManager:-1 - Serialized idata file found, C:\Users\Mila\AppData\Local\Temp\XlnxSfxC6444382\bin\..\data\idata.ser.z
+2026-10-31 16:07:49,705 DEBUG: com.xilinx.installer.data.IDataManager:-1 - deserialized file: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC6444382\bin\..\data\idata.ser.z in 0 min, 2 sec
+2026-10-31 16:07:49,754 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:07:49,754 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:07:49,756 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:07:49,756 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:07:49,756 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:07:49,756 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:07:49,778 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:07:49,778 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:07:49,778 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:07:49,778 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:07:49,778 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:07:49,778 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:07:49,790 DEBUG: com.xilinx.installer.data.IDataManager:-1 - Adjusted idata file: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC6444382\bin\..\data\idata.ser.z in 29890987 min, 47 sec
+2026-10-31 16:07:49,801 DEBUG: com.xilinx.installer.data.postInst.a:-1 - This is a fresh installation, no installation data file found.
+2026-10-31 16:07:49,837 DEBUG: com.xilinx.installer.api.d:-1 - This is a fresh installation.
+2026-10-31 16:07:49,927 DEBUG: com.xilinx.installer.api.d:-1 - Selected Product is: Vitis
+2026-10-31 16:07:49,931 DEBUG: com.xilinx.installer.api.d:-1 - Selected Package is: Vitis Unified Software Platform
+2026-10-31 16:07:49,933 DEBUG: com.xilinx.installer.api.e:-1 - load the archive content info file C:\Users\Mila\AppData\Local\Temp\XlnxSfxC6444382\bin\..\data\arc.dat
+2026-10-31 16:07:54,974 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)vitis_cplus_0007_2024.1_0522_2023
+2026-10-31 16:07:54,992 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)sdk_gnu_0010_2024.1_0522_2023
+2026-10-31 16:07:54,997 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)sdk_gnu_0004_2024.1_0522_2023
+2026-10-31 16:07:54,997 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0337_2024.1_0522_2023
+2026-10-31 16:07:55,005 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0219_2024.1_0522_2023
+2026-10-31 16:07:55,011 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0864_2024.1_0522_2023
+2026-10-31 16:07:55,019 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0182_2024.1_0522_2023
+2026-10-31 16:07:55,019 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)sdk_gnu_0011_2024.1_0522_2023
+2026-10-31 16:07:55,027 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0828_2024.1_0522_2023
+2026-10-31 16:07:55,055 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0747_2024.1_0522_2023
+2026-10-31 16:07:55,059 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0762_2024.1_0522_2023
+2026-10-31 16:07:55,078 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0624_2024.1_0522_2023
+2026-10-31 16:07:55,078 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)vitis_cplus_0005_2024.1_0522_2023
+2026-10-31 16:07:55,090 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0060_2024.1_0522_2023
+2026-10-31 16:07:55,090 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0331_2024.1_0522_2023
+2026-10-31 16:07:55,103 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)vitis_cplus_0002_2024.1_0522_2023
+2026-10-31 16:07:55,121 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)sdk_gnu_0009_2024.1_0522_2023
+2026-10-31 16:07:55,190 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0083_2024.1_0522_2023
+2026-10-31 16:07:55,196 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)docnav_0006_2024.1_0522_2023
+2026-10-31 16:07:55,212 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0165_2024.1_0522_2023
+2026-10-31 16:07:55,220 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0211_2024.1_0522_2023
+2026-10-31 16:07:55,231 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)sdk_gnu_0008_2024.1_0522_2023
+2026-10-31 16:07:55,231 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0354_2024.1_0522_2023
+2026-10-31 16:07:55,244 DEBUG: com.xilinx.installer.api.e:-1 - No archive content info for archive (listed but no details)rdi_0026_2024.1_0522_2023
+2026-10-31 16:07:55,244 DEBUG: com.xilinx.installer.api.e:-1 - Loaded archives content file in 0 min, 5 sec
+2026-10-31 16:07:55,504 DEBUG: com.xilinx.installer.api.e:-1 - PAYLOAD_LOCATION_FROM_USER is not set.
+2026-10-31 16:07:55,504 DEBUG: com.xilinx.installer.api.e:-1 - Payload was not found in the image, C:\Users\Mila\AppData\Local\Temp\XlnxSfxC6444382\bin\..\payload does NOT exist.
+2026-10-31 16:07:55,504 DEBUG: com.xilinx.installer.api.e:-1 - Payload location could not be set at this point.
+2026-10-31 16:07:55,504 DEBUG: com.xilinx.installer.gui.q:-1 - Class to load: com.xilinx.installer.gui.panel.WelcomePanel, refKey: WelcomePanel_Install
+2026-10-31 16:07:55,510 DEBUG: com.xilinx.installer.gui.panel.WelcomePanel:-1 - Welcome panel message is: <p>We are glad you have chosen AMD as your platform development partner. This program can install the AMD products including Vitis, Vivado Design Environment, Lab Edition, Bootgen, HW_Server, Power Design Manager and Documentation Navigator.<p>Supported operating systems for 2024.1 are:<br><p>- Windows 10 Professional and Enterprise versions 22H2: 64-bit <br>- Windows 11 Enterprise 22H2, 23H2: 64-bit <br></p></p>
+</p>
+<p>Note: Individual products in this installer may support a smaller subset of this list. Please refer to the relevant User Guides for the latest OS information.</p>
+<p>Note: This release requires upgrading your license server tools to the Flex 11.17.2 versions. Please confirm with your license admin that the correct version of the license server tools are installed and available, before running the tools.</p>
+<p style="color:red">To reduce installation time, we recommend that you disable any anti-virus software before continuing. Please disable any power saving settings of your machine (automatic sleep mode) when running the installer.</p>
+ Supported OS: Supported operating systems for 2024.1 are:<br><p>- Windows 10 Professional and Enterprise versions 22H2: 64-bit <br>- Windows 11 Enterprise 22H2, 23H2: 64-bit <br></p></p>
+
+2026-10-31 16:07:55,637 DEBUG: com.xilinx.installer.gui.q:-1 - Class to load: com.xilinx.installer.gui.panel.installtype.InstallationTypeTwoOptionsPanel, refKey: InstallationTypeWithLoginPanel_Install
+2026-10-31 16:07:55,892 DEBUG: com.xilinx.installer.gui.q:-1 - Class to load: com.xilinx.installer.gui.panel.packages.simple.ProductsPanel, refKey: ProductPanel_Install
+2026-10-31 16:07:56,689 DEBUG: com.xilinx.installer.gui.q:-1 - Class to load: com.xilinx.installer.gui.panel.packages.simple.PackagesPanel, refKey: PackagePanel_Install
+2026-10-31 16:07:56,896 DEBUG: com.xilinx.installer.gui.q:-1 - Class to load: com.xilinx.installer.gui.panel.packages.simple.ModulesPanel, refKey: ModulesPanel_Install
+2026-10-31 16:07:57,093 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=Scout_Product]]
+2026-10-31 16:07:57,093 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=Vitis_Cache]]
+2026-10-31 16:07:57,093 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=Vivado_for_Scout]]
+2026-10-31 16:07:57,093 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=Vitis_HLS]]
+2026-10-31 16:07:57,093 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=SoCs_All_Devices_DevModule]]
+2026-10-31 16:07:57,093 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=7_Series_Devices_Edition_Merged]]
+2026-10-31 16:07:57,093 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=8_Series_Devices_Edition_Merged]]
+2026-10-31 16:07:57,095 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=UltraScale_Plus_All_Devices_DevModule]]
+2026-10-31 16:07:57,095 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=Versal_DevModule]]
+2026-10-31 16:07:57,099 DEBUG: n.j:-1 - Module: Vitis dest: C:\Xilinx\Vitis\2024.1 Archive numbers in module: 294 Total archive numbers: 294
+2026-10-31 16:07:57,099 DEBUG: n.j:-1 - Module: Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 212 Total archive numbers: 506
+2026-10-31 16:07:57,099 DEBUG: n.j:-1 - Module: Vitis C++ dest: C:\Xilinx\Vitis_HLS\2024.1\vcxx Archive numbers in module: 8 Total archive numbers: 514
+2026-10-31 16:07:57,099 DEBUG: n.j:-1 - Module: Vitis HLS dest: C:\Xilinx\Vitis_HLS\2024.1 Archive numbers in module: 42 Total archive numbers: 556
+2026-10-31 16:07:57,099 DEBUG: n.j:-1 - Module: Adds Common Links dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 556
+2026-10-31 16:07:57,099 DEBUG: n.j:-1 - Module: System Generator dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 1 Total archive numbers: 557
+2026-10-31 16:07:57,099 DEBUG: n.j:-1 - Module: Model Composer dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 29 Total archive numbers: 586
+2026-10-31 16:07:57,099 DEBUG: n.j:-1 - Module: Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 0 Total archive numbers: 586
+2026-10-31 16:07:57,106 DEBUG: n.j:-1 - Module: DocNav dest: C:\Xilinx\DocNav Archive numbers in module: 3 Total archive numbers: 589
+2026-10-31 16:07:57,108 DEBUG: n.j:-1 - Module: Xilinx Information Center dest: C:\Xilinx\xic Archive numbers in module: 25 Total archive numbers: 614
+2026-10-31 16:07:57,108 DEBUG: n.j:-1 - Module: Devices for Alveo and edge acceleration platforms dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 122 Total archive numbers: 715
+2026-10-31 16:07:57,108 DEBUG: n.j:-1 - Module: Shared Data dest: C:\Xilinx\SharedData\2024.1 Archive numbers in module: 265 Total archive numbers: 980
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: Install devices for Alveo and edge acceleration platforms dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 980
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: Install Devices for Kria SOMs and Starter Kits dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 983
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: Zynq-7000 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 30 Total archive numbers: 990
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 13 Total archive numbers: 1003
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: Zynq-7000 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1003
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: Zynq UltraScale+ MPSoC Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 81 Total archive numbers: 1041
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: xilinx_zcu102_base platform dest: C:\Xilinx\Vitis\2024.1\base_platforms Archive numbers in module: 1 Total archive numbers: 1042
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: xilinx_zcu104_base platform dest: C:\Xilinx\Vitis\2024.1\base_platforms Archive numbers in module: 1 Total archive numbers: 1043
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: xilinx_zcu102_base_dfx platform dest: C:\Xilinx\Vitis\2024.1\base_platforms Archive numbers in module: 1 Total archive numbers: 1044
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: Zynq UltraScale+ MPSoC dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1044
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: Zynq UltraScale+ RFSoC dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 36 Total archive numbers: 1062
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: SoCs dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1062
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: Artix-7 Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 23 Total archive numbers: 1070
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 13 Total archive numbers: 1070
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: Artix-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1070
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: Kintex-7 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 22 Total archive numbers: 1077
+2026-10-31 16:07:57,110 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 13 Total archive numbers: 1077
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Kintex-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1077
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Spartan-7 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 20 Total archive numbers: 1081
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 13 Total archive numbers: 1081
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Spartan-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1081
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Virtex-7 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 23 Total archive numbers: 1089
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 13 Total archive numbers: 1089
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Virtex-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1089
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: 7 Series dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1089
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Kintex UltraScale dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 40 Total archive numbers: 1103
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Virtex UltraScale dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 27 Total archive numbers: 1115
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: UltraScale dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1115
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Kintex UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 38 Total archive numbers: 1136
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Artix UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 31 Total archive numbers: 1143
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Virtex UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 57 Total archive numbers: 1162
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Virtex UltraScale+ HBM dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 44 Total archive numbers: 1176
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Virtex UltraScale+ 58G dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 1189
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1189
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Versal AI Core Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 28 Total archive numbers: 1191
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: Cardano for Vitis dest: C:\Xilinx\Vitis\2024.1\aietools Archive numbers in module: 0 Total archive numbers: 1191
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: xilinx_vck190_base platform dest: C:\Xilinx\Vitis\2024.1\base_platforms Archive numbers in module: 1 Total archive numbers: 1192
+2026-10-31 16:07:57,112 DEBUG: n.j:-1 - Module: xilinx_vck190_base_dfx platform dest: C:\Xilinx\Vitis\2024.1\base_platforms Archive numbers in module: 1 Total archive numbers: 1193
+2026-10-31 16:07:57,114 DEBUG: n.j:-1 - Module: Shared Data dest: C:\Xilinx\SharedData\2024.1 Archive numbers in module: 265 Total archive numbers: 1193
+2026-10-31 16:07:57,114 DEBUG: n.j:-1 - Module: Versal Vault Manifests dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 2 Total archive numbers: 1194
+2026-10-31 16:07:57,114 DEBUG: n.j:-1 - Module: Versal AI Core Series dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1194
+2026-10-31 16:07:57,114 DEBUG: n.j:-1 - Module: Versal Prime Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 26 Total archive numbers: 1194
+2026-10-31 16:07:57,114 DEBUG: n.j:-1 - Module: xilinx_vmk180_base platform dest: C:\Xilinx\Vitis\2024.1\base_platforms Archive numbers in module: 1 Total archive numbers: 1195
+2026-10-31 16:07:57,114 DEBUG: n.j:-1 - Module: Shared Data dest: C:\Xilinx\SharedData\2024.1 Archive numbers in module: 265 Total archive numbers: 1195
+2026-10-31 16:07:57,114 DEBUG: n.j:-1 - Module: Versal Vault Manifests dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 2 Total archive numbers: 1195
+2026-10-31 16:07:57,114 DEBUG: n.j:-1 - Module: Versal Prime Series dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1195
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Versal AI Edge Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 28 Total archive numbers: 1197
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Cardano for Vitis dest: C:\Xilinx\Vitis\2024.1\aietools Archive numbers in module: 0 Total archive numbers: 1197
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: xilinx_vek280_base platform dest: C:\Xilinx\Vitis\2024.1\base_platforms Archive numbers in module: 2 Total archive numbers: 1199
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Shared Data dest: C:\Xilinx\SharedData\2024.1 Archive numbers in module: 265 Total archive numbers: 1199
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Versal Vault Manifests dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 2 Total archive numbers: 1199
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Versal AI Edge Series dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1199
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Versal Premium Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 1201
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Shared Data dest: C:\Xilinx\SharedData\2024.1 Archive numbers in module: 265 Total archive numbers: 1201
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Versal Vault Manifests dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 2 Total archive numbers: 1201
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Versal Premium Series dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1201
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Versal HBM Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 26 Total archive numbers: 1203
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Shared Data dest: C:\Xilinx\SharedData\2024.1 Archive numbers in module: 265 Total archive numbers: 1203
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Versal Vault Manifests dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 2 Total archive numbers: 1203
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Versal HBM Series dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1203
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Versal ACAP dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1203
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Module: Devices for Custom Platforms dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 1203
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Download archive numbers: 890
+2026-10-31 16:07:57,117 DEBUG: n.j:-1 - Download archive numbers: 890
+2026-10-31 16:07:57,135 DEBUG: com.xilinx.installer.gui.q:-1 - Class to load: com.xilinx.installer.gui.panel.eula.EULAsPanel, refKey: EULAPanel_Install
+2026-10-31 16:07:57,137 DEBUG: com.xilinx.installer.gui.q:-1 - Class to load: com.xilinx.installer.gui.panel.destination.DestinationPanel, refKey: DestinationPanel_Install
+2026-10-31 16:07:57,161 DEBUG: com.xilinx.installer.gui.q:-1 - Class to load: com.xilinx.installer.gui.panel.summary.SummaryPanel, refKey: SummaryPanel_Install
+2026-10-31 16:07:57,162 DEBUG: com.xilinx.installer.gui.q:-1 - Class to load: com.xilinx.installer.gui.panel.progress.ModernProgressPanel, refKey: ProgressPanel_Install
+2026-10-31 16:07:57,175 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VitisProd package selected: Scout_Edition Hide Package Panel: true
+2026-10-31 16:07:57,286 INFO : com.xilinx.installer.gui.G:-1 - Started in: 9 Sec
+2026-10-31 16:07:57,737 DEBUG: j.b:-1 - Could not auto detect proxy settings
+2026-10-31 16:07:57,740 DEBUG: j.b:-1 - XILINX_URL is set to  https://www.xilinx.com/direct/swhelp
+2026-10-31 16:07:57,745 DEBUG: j.b:-1 - Will download https://www.xilinx.com/direct/swhelp/installClientInfo.dat
+2026-10-31 16:07:57,749 DEBUG: j.l:-1 - Download to C:\Users\Mila\AppData\Local\Temp\1793459277737\installClientInfo.dat
+2026-10-31 16:07:57,750 DEBUG: j.l:-1 - File not exists or incomplete file C:\Users\Mila\AppData\Local\Temp\1793459277737\installClientInfo.dat,  deleting and starting download from scratch.
+2026-10-31 16:07:57,752 DEBUG: j.l:-1 - https download: https://www.xilinx.com/direct/swhelp/installClientInfo.dat
+2026-10-31 16:08:00,231 DEBUG: j.l:-1 - Successfully downloaded https://www.xilinx.com/direct/swhelp/installClientInfo.dat. Downloaded 1375 bytes, elapsedTime: 0:0:0:0
+2026-10-31 16:08:00,231 INFO : j.b:-1 - Internet connection validated, can connect to internet.
+2026-10-31 16:08:00,231 DEBUG: j.b:-1 - Loading install client info from: C:\Users\Mila\AppData\Local\Temp\1793459277737\installClientInfo.dat
+2026-10-31 16:09:10,229 DEBUG: com.xilinx.installer.gui.panel.installtype.InstallationTypeTwoOptionsPanel:-1 - The install web client version 2024.1 is valid.
+2026-10-31 16:09:10,248 DEBUG: com.xilinx.installer.gui.y:-1 - Start to test user login with new setting
+2026-10-31 16:09:10,328 DEBUG: com.xilinx.installer.gui.y:-1 - testUserLoginWithNewSetting waiting for login results
+2026-10-31 16:09:10,328 DEBUG: com.xilinx.installer.gui.y$a:-1 - VALIDATE_LOGIN_CREDENTIALS
+2026-10-31 16:09:10,355 DEBUG: b.g:-1 - Post url (encrypted passwd): https://www.xilinx.com/bin/public/webinstall/sso/authenticator?xilinxUserId=dm240454%40student.etf.bg.ac.rs
+2026-10-31 16:09:11,880 DEBUG: b.g:-1 - rspStatusCode: 404 rspReason: Not Found
+2026-10-31 16:09:12,051 DEBUG: b.g:-1 - Authentication error: Invalid E-mail Address or Password.
+b.d: Invalid E-mail Address or Password.
+	at b.g.a(Unknown Source)
+	at com.xilinx.installer.gui.y$a.a(Unknown Source)
+	at com.xilinx.installer.gui.y$a.doInBackground(Unknown Source)
+	at java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:305)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:342)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-10-31 16:09:12,053 DEBUG: b.g:-1 - Authentication finally, close http client
+2026-10-31 16:09:12,053 ERROR: com.xilinx.installer.gui.y$a:-1 - Authentication error: Invalid E-mail Address or Password.
+2026-10-31 16:09:12,106 DEBUG: com.xilinx.installer.gui.y$a:-1 - Invalid User Login Authentication error: Invalid E-mail Address or Password. Please verify your E-mail Address and/or Password and try again.
+2026-10-31 16:09:12,342 DEBUG: com.xilinx.installer.gui.y:-1 - testUserLoginWithNewSetting got login results
+2026-10-31 16:09:30,031 DEBUG: com.xilinx.installer.gui.panel.installtype.InstallationTypeTwoOptionsPanel:-1 - The install web client version 2024.1 is valid.
+2026-10-31 16:09:30,044 DEBUG: com.xilinx.installer.gui.y:-1 - Start to test user login with new setting
+2026-10-31 16:09:30,102 DEBUG: com.xilinx.installer.gui.y:-1 - testUserLoginWithNewSetting waiting for login results
+2026-10-31 16:09:30,102 DEBUG: com.xilinx.installer.gui.y$a:-1 - VALIDATE_LOGIN_CREDENTIALS
+2026-10-31 16:09:30,103 DEBUG: b.g:-1 - Post url (encrypted passwd): https://www.xilinx.com/bin/public/webinstall/sso/authenticator?xilinxUserId=dm240454%40student.etf.bg.ac.rs
+2026-10-31 16:09:32,146 DEBUG: b.g:-1 - rspStatusCode: 404 rspReason: Not Found
+2026-10-31 16:09:32,968 DEBUG: b.g:-1 - Authentication error: Invalid E-mail Address or Password.
+b.d: Invalid E-mail Address or Password.
+	at b.g.a(Unknown Source)
+	at com.xilinx.installer.gui.y$a.a(Unknown Source)
+	at com.xilinx.installer.gui.y$a.doInBackground(Unknown Source)
+	at java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:305)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:342)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-10-31 16:09:32,968 DEBUG: b.g:-1 - Authentication finally, close http client
+2026-10-31 16:09:32,968 ERROR: com.xilinx.installer.gui.y$a:-1 - Authentication error: Invalid E-mail Address or Password.
+2026-10-31 16:09:33,018 DEBUG: com.xilinx.installer.gui.y$a:-1 - Invalid User Login Authentication error: Invalid E-mail Address or Password. Please verify your E-mail Address and/or Password and try again.
+2026-10-31 16:09:33,130 DEBUG: com.xilinx.installer.gui.y:-1 - testUserLoginWithNewSetting got login results
+2026-10-31 16:09:44,850 DEBUG: com.xilinx.installer.gui.panel.installtype.InstallationTypeTwoOptionsPanel:-1 - The install web client version 2024.1 is valid.
+2026-10-31 16:09:44,872 DEBUG: com.xilinx.installer.gui.y:-1 - Start to test user login with new setting
+2026-10-31 16:09:44,963 DEBUG: com.xilinx.installer.gui.y:-1 - testUserLoginWithNewSetting waiting for login results
+2026-10-31 16:09:44,963 DEBUG: com.xilinx.installer.gui.y$a:-1 - VALIDATE_LOGIN_CREDENTIALS
+2026-10-31 16:09:44,965 DEBUG: b.g:-1 - Post url (encrypted passwd): https://www.xilinx.com/bin/public/webinstall/sso/authenticator?xilinxUserId=dm240454%40student.etf.bg.ac.rs
+2026-10-31 16:09:46,800 DEBUG: b.g:-1 - rspStatusCode: 404 rspReason: Not Found
+2026-10-31 16:09:47,083 DEBUG: b.g:-1 - Authentication error: Invalid E-mail Address or Password.
+b.d: Invalid E-mail Address or Password.
+	at b.g.a(Unknown Source)
+	at com.xilinx.installer.gui.y$a.a(Unknown Source)
+	at com.xilinx.installer.gui.y$a.doInBackground(Unknown Source)
+	at java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:305)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:342)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-10-31 16:09:47,083 DEBUG: b.g:-1 - Authentication finally, close http client
+2026-10-31 16:09:47,083 ERROR: com.xilinx.installer.gui.y$a:-1 - Authentication error: Invalid E-mail Address or Password.
+2026-10-31 16:09:47,120 DEBUG: com.xilinx.installer.gui.y$a:-1 - Invalid User Login Authentication error: Invalid E-mail Address or Password. Please verify your E-mail Address and/or Password and try again.
+2026-10-31 16:09:47,988 DEBUG: com.xilinx.installer.gui.y:-1 - testUserLoginWithNewSetting got login results
+2026-10-31 16:10:29,330 DEBUG: com.xilinx.installer.gui.panel.installtype.InstallationTypeTwoOptionsPanel:-1 - The install web client version 2024.1 is valid.
+2026-10-31 16:10:29,350 DEBUG: com.xilinx.installer.gui.y:-1 - Start to test user login with new setting
+2026-10-31 16:10:29,429 DEBUG: com.xilinx.installer.gui.y:-1 - testUserLoginWithNewSetting waiting for login results
+2026-10-31 16:10:29,429 DEBUG: com.xilinx.installer.gui.y$a:-1 - VALIDATE_LOGIN_CREDENTIALS
+2026-10-31 16:10:29,445 DEBUG: b.g:-1 - Post url (encrypted passwd): https://www.xilinx.com/bin/public/webinstall/sso/authenticator?xilinxUserId=dm240454d%40student.etf.bg.ac.rs
+2026-10-31 16:10:30,756 DEBUG: b.g:-1 - rspStatusCode: 200 rspReason: OK
+2026-10-31 16:10:30,781 DEBUG: b.g:-1 - Authentication finally, close http client
+2026-10-31 16:10:30,820 DEBUG: com.xilinx.installer.gui.y:-1 - testUserLoginWithNewSetting got login results
+2026-10-31 16:10:30,823 DEBUG: com.xilinx.installer.gui.panel.installtype.InstallationTypeTwoOptionsPanel:-1 - The install web client version 2024.1 is valid.
+2026-10-31 16:10:42,551 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VivadoProd package selected: VivadoDesignEdition_Web Hide Package Panel: false
+2026-10-31 16:10:47,608 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VitisEmbedded package selected: Vitis_SDK_Edition Hide Package Panel: true
+2026-10-31 16:10:48,121 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: BootgenProd package selected: SDK_BootGen_Edition Hide Package Panel: true
+2026-10-31 16:10:48,154 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: LabtoolProd package selected: Vivado_Lab Hide Package Panel: true
+2026-10-31 16:10:48,185 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: HWServerProd package selected: HW_Server_Edition Hide Package Panel: true
+2026-10-31 16:10:48,219 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: PDM package selected: XPP_Edition Hide Package Panel: true
+2026-10-31 16:10:48,249 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: DocNavProd package selected: DocNav_PCKG Hide Package Panel: true
+2026-10-31 16:10:48,283 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VitisProd package selected: Scout_Edition Hide Package Panel: true
+2026-10-31 16:10:48,315 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VivadoProd package selected: VivadoDesignEdition_Web Hide Package Panel: false
+2026-10-31 16:10:48,346 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VitisEmbedded package selected: Vitis_SDK_Edition Hide Package Panel: true
+2026-10-31 16:10:48,380 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: BootgenProd package selected: SDK_BootGen_Edition Hide Package Panel: true
+2026-10-31 16:10:48,413 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: LabtoolProd package selected: Vivado_Lab Hide Package Panel: true
+2026-10-31 16:10:48,445 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: HWServerProd package selected: HW_Server_Edition Hide Package Panel: true
+2026-10-31 16:10:48,472 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: PDM package selected: XPP_Edition Hide Package Panel: true
+2026-10-31 16:10:48,504 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: DocNavProd package selected: DocNav_PCKG Hide Package Panel: true
+2026-10-31 16:10:48,543 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VitisProd package selected: Scout_Edition Hide Package Panel: true
+2026-10-31 16:10:48,568 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VivadoProd package selected: VivadoDesignEdition_Web Hide Package Panel: false
+2026-10-31 16:10:48,600 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VitisEmbedded package selected: Vitis_SDK_Edition Hide Package Panel: true
+2026-10-31 16:10:48,632 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: BootgenProd package selected: SDK_BootGen_Edition Hide Package Panel: true
+2026-10-31 16:10:48,664 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: LabtoolProd package selected: Vivado_Lab Hide Package Panel: true
+2026-10-31 16:10:48,703 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: HWServerProd package selected: HW_Server_Edition Hide Package Panel: true
+2026-10-31 16:10:49,728 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: LabtoolProd package selected: Vivado_Lab Hide Package Panel: true
+2026-10-31 16:10:50,243 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: BootgenProd package selected: SDK_BootGen_Edition Hide Package Panel: true
+2026-10-31 16:10:50,271 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VitisEmbedded package selected: Vitis_SDK_Edition Hide Package Panel: true
+2026-10-31 16:10:50,304 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VivadoProd package selected: VivadoDesignEdition_Web Hide Package Panel: false
+2026-10-31 16:10:50,335 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VitisProd package selected: Scout_Edition Hide Package Panel: true
+2026-10-31 16:10:50,369 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: DocNavProd package selected: DocNav_PCKG Hide Package Panel: true
+2026-10-31 16:10:50,398 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: PDM package selected: XPP_Edition Hide Package Panel: true
+2026-10-31 16:10:50,430 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: HWServerProd package selected: HW_Server_Edition Hide Package Panel: true
+2026-10-31 16:10:50,470 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: LabtoolProd package selected: Vivado_Lab Hide Package Panel: true
+2026-10-31 16:10:50,499 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: BootgenProd package selected: SDK_BootGen_Edition Hide Package Panel: true
+2026-10-31 16:10:50,914 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: LabtoolProd package selected: Vivado_Lab Hide Package Panel: true
+2026-10-31 16:10:51,463 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: BootgenProd package selected: SDK_BootGen_Edition Hide Package Panel: true
+2026-10-31 16:10:51,681 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VitisEmbedded package selected: Vitis_SDK_Edition Hide Package Panel: true
+2026-10-31 16:10:51,885 DEBUG: com.xilinx.installer.gui.InstallerGUI:-1 - Selected product: VivadoProd package selected: VivadoDesignEdition_Web Hide Package Panel: false
+2026-10-31 16:11:49,409 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=VivadoWP]]
+2026-10-31 16:11:49,409 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=Vitis_HLS]]
+2026-10-31 16:11:49,409 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=SoCs_WebPACK_DevModule]]
+2026-10-31 16:11:49,409 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=7_Series_Devices_WP]]
+2026-10-31 16:11:49,411 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=8_Series_Devices_WP]]
+2026-10-31 16:11:49,411 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=UltraScale_Plus_WP_DevModule]]
+2026-10-31 16:11:49,411 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:-1 - expand for moduleIDataEltDecorator [element=IDataElement [refKey=Versal_DevModule]]
+2026-10-31 16:11:49,414 DEBUG: n.j:-1 - Module: Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 203 Total archive numbers: 203
+2026-10-31 16:11:49,414 DEBUG: n.j:-1 - Module: Vitis C++ dest: C:\Xilinx\Vitis_HLS\2024.1\vcxx Archive numbers in module: 8 Total archive numbers: 211
+2026-10-31 16:11:49,414 DEBUG: n.j:-1 - Module: Vitis HLS dest: C:\Xilinx\Vitis_HLS\2024.1 Archive numbers in module: 42 Total archive numbers: 253
+2026-10-31 16:11:49,414 DEBUG: n.j:-1 - Module: Adds Common Links dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 253
+2026-10-31 16:11:49,414 DEBUG: n.j:-1 - Module: System Generator dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 1 Total archive numbers: 254
+2026-10-31 16:11:49,414 DEBUG: n.j:-1 - Module: Model Composer dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 29 Total archive numbers: 283
+2026-10-31 16:11:49,414 DEBUG: n.j:-1 - Module: Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 0 Total archive numbers: 283
+2026-10-31 16:11:49,414 DEBUG: n.j:-1 - Module: DocNav dest: C:\Xilinx\DocNav Archive numbers in module: 3 Total archive numbers: 286
+2026-10-31 16:11:49,425 DEBUG: n.j:-1 - Module: Xilinx Information Center dest: C:\Xilinx\xic Archive numbers in module: 25 Total archive numbers: 311
+2026-10-31 16:11:49,425 DEBUG: n.j:-1 - Module: Install Devices for Kria SOMs and Starter Kits dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 328
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: Zynq-7000 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 22 Total archive numbers: 338
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 347
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: Zynq-7000 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 347
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: Zynq UltraScale+ MPSoC dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 59 Total archive numbers: 376
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: Artix-7 Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 21 Total archive numbers: 382
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 382
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: Artix-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 382
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: Kintex-7 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 18 Total archive numbers: 386
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 386
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: Kintex-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 386
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: Spartan-7 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 20 Total archive numbers: 390
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 390
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: Spartan-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 390
+2026-10-31 16:11:49,427 DEBUG: n.j:-1 - Module: Kintex UltraScale dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 27 Total archive numbers: 404
+2026-10-31 16:11:49,429 DEBUG: n.j:-1 - Module: Kintex UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 28 Total archive numbers: 416
+2026-10-31 16:11:49,429 DEBUG: n.j:-1 - Module: Artix UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 28 Total archive numbers: 420
+2026-10-31 16:11:49,429 DEBUG: n.j:-1 - Module: Virtex UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 434
+2026-10-31 16:11:49,429 DEBUG: n.j:-1 - Module: Virtex UltraScale+ HBM dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 34 Total archive numbers: 452
+2026-10-31 16:11:49,429 DEBUG: n.j:-1 - Module: Virtex UltraScale+ 58G dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 21 Total archive numbers: 458
+2026-10-31 16:11:49,429 DEBUG: n.j:-1 - Module: UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 458
+2026-10-31 16:11:49,434 DEBUG: n.j:-1 - Download archive numbers: 391
+2026-10-31 16:11:49,434 DEBUG: n.j:-1 - Download archive numbers: 391
+2026-10-31 16:12:18,469 DEBUG: n.j:-1 - Module: Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 203 Total archive numbers: 203
+2026-10-31 16:12:18,469 DEBUG: n.j:-1 - Module: Vitis C++ dest: C:\Xilinx\Vitis_HLS\2024.1\vcxx Archive numbers in module: 8 Total archive numbers: 211
+2026-10-31 16:12:18,471 DEBUG: n.j:-1 - Module: Vitis HLS dest: C:\Xilinx\Vitis_HLS\2024.1 Archive numbers in module: 42 Total archive numbers: 253
+2026-10-31 16:12:18,471 DEBUG: n.j:-1 - Module: Adds Common Links dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 253
+2026-10-31 16:12:18,471 DEBUG: n.j:-1 - Module: System Generator dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 1 Total archive numbers: 254
+2026-10-31 16:12:18,473 DEBUG: n.j:-1 - Module: Model Composer dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 29 Total archive numbers: 283
+2026-10-31 16:12:18,473 DEBUG: n.j:-1 - Module: Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 0 Total archive numbers: 283
+2026-10-31 16:12:18,479 DEBUG: n.j:-1 - Module: DocNav dest: C:\Xilinx\DocNav Archive numbers in module: 3 Total archive numbers: 286
+2026-10-31 16:12:18,486 DEBUG: n.j:-1 - Module: Xilinx Information Center dest: C:\Xilinx\xic Archive numbers in module: 25 Total archive numbers: 311
+2026-10-31 16:12:18,486 DEBUG: n.j:-1 - Module: Install Devices for Kria SOMs and Starter Kits dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 328
+2026-10-31 16:12:18,486 DEBUG: n.j:-1 - Module: Zynq-7000 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 22 Total archive numbers: 338
+2026-10-31 16:12:18,488 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 347
+2026-10-31 16:12:18,490 DEBUG: n.j:-1 - Module: Zynq-7000 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 347
+2026-10-31 16:12:18,490 DEBUG: n.j:-1 - Module: Artix-7 Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 21 Total archive numbers: 353
+2026-10-31 16:12:18,490 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 353
+2026-10-31 16:12:18,492 DEBUG: n.j:-1 - Module: Artix-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 353
+2026-10-31 16:12:18,492 DEBUG: n.j:-1 - Module: Kintex-7 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 18 Total archive numbers: 357
+2026-10-31 16:12:18,492 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 357
+2026-10-31 16:12:18,492 DEBUG: n.j:-1 - Module: Kintex-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 357
+2026-10-31 16:12:18,492 DEBUG: n.j:-1 - Module: Spartan-7 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 20 Total archive numbers: 361
+2026-10-31 16:12:18,493 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 361
+2026-10-31 16:12:18,493 DEBUG: n.j:-1 - Module: Spartan-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 361
+2026-10-31 16:12:18,493 DEBUG: n.j:-1 - Module: Kintex UltraScale dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 27 Total archive numbers: 375
+2026-10-31 16:12:18,493 DEBUG: n.j:-1 - Module: Kintex UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 28 Total archive numbers: 387
+2026-10-31 16:12:18,493 DEBUG: n.j:-1 - Module: Artix UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 28 Total archive numbers: 391
+2026-10-31 16:12:18,493 DEBUG: n.j:-1 - Module: Virtex UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 405
+2026-10-31 16:12:18,493 DEBUG: n.j:-1 - Module: Virtex UltraScale+ HBM dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 34 Total archive numbers: 423
+2026-10-31 16:12:18,493 DEBUG: n.j:-1 - Module: Virtex UltraScale+ 58G dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 21 Total archive numbers: 429
+2026-10-31 16:12:18,493 DEBUG: n.j:-1 - Module: UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 429
+2026-10-31 16:12:18,504 DEBUG: n.j:-1 - Download archive numbers: 362
+2026-10-31 16:12:18,504 DEBUG: n.j:-1 - Download archive numbers: 362
+2026-10-31 16:12:31,225 DEBUG: n.j:-1 - Module: Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 203 Total archive numbers: 203
+2026-10-31 16:12:31,225 DEBUG: n.j:-1 - Module: Vitis C++ dest: C:\Xilinx\Vitis_HLS\2024.1\vcxx Archive numbers in module: 8 Total archive numbers: 211
+2026-10-31 16:12:31,225 DEBUG: n.j:-1 - Module: Vitis HLS dest: C:\Xilinx\Vitis_HLS\2024.1 Archive numbers in module: 42 Total archive numbers: 253
+2026-10-31 16:12:31,225 DEBUG: n.j:-1 - Module: Adds Common Links dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 253
+2026-10-31 16:12:31,225 DEBUG: n.j:-1 - Module: System Generator dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 1 Total archive numbers: 254
+2026-10-31 16:12:31,225 DEBUG: n.j:-1 - Module: Model Composer dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 29 Total archive numbers: 283
+2026-10-31 16:12:31,225 DEBUG: n.j:-1 - Module: Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 0 Total archive numbers: 283
+2026-10-31 16:12:31,225 DEBUG: n.j:-1 - Module: DocNav dest: C:\Xilinx\DocNav Archive numbers in module: 3 Total archive numbers: 286
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Xilinx Information Center dest: C:\Xilinx\xic Archive numbers in module: 25 Total archive numbers: 311
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Install Devices for Kria SOMs and Starter Kits dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 328
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Zynq-7000 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 22 Total archive numbers: 338
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 347
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Zynq-7000 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 347
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Kintex-7 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 18 Total archive numbers: 351
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 351
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Kintex-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 351
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Spartan-7 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 20 Total archive numbers: 357
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 357
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Spartan-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 357
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Kintex UltraScale dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 27 Total archive numbers: 371
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Kintex UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 28 Total archive numbers: 383
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Artix UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 28 Total archive numbers: 387
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Virtex UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 401
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Virtex UltraScale+ HBM dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 34 Total archive numbers: 419
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: Virtex UltraScale+ 58G dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 21 Total archive numbers: 425
+2026-10-31 16:12:31,237 DEBUG: n.j:-1 - Module: UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 425
+2026-10-31 16:12:31,253 DEBUG: n.j:-1 - Download archive numbers: 358
+2026-10-31 16:12:31,253 DEBUG: n.j:-1 - Download archive numbers: 358
+2026-10-31 16:12:32,234 DEBUG: n.j:-1 - Module: Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 203 Total archive numbers: 203
+2026-10-31 16:12:32,234 DEBUG: n.j:-1 - Module: Vitis C++ dest: C:\Xilinx\Vitis_HLS\2024.1\vcxx Archive numbers in module: 8 Total archive numbers: 211
+2026-10-31 16:12:32,234 DEBUG: n.j:-1 - Module: Vitis HLS dest: C:\Xilinx\Vitis_HLS\2024.1 Archive numbers in module: 42 Total archive numbers: 253
+2026-10-31 16:12:32,234 DEBUG: n.j:-1 - Module: Adds Common Links dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 253
+2026-10-31 16:12:32,234 DEBUG: n.j:-1 - Module: System Generator dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 1 Total archive numbers: 254
+2026-10-31 16:12:32,234 DEBUG: n.j:-1 - Module: Model Composer dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 29 Total archive numbers: 283
+2026-10-31 16:12:32,234 DEBUG: n.j:-1 - Module: Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 0 Total archive numbers: 283
+2026-10-31 16:12:32,234 DEBUG: n.j:-1 - Module: DocNav dest: C:\Xilinx\DocNav Archive numbers in module: 3 Total archive numbers: 286
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: Xilinx Information Center dest: C:\Xilinx\xic Archive numbers in module: 25 Total archive numbers: 311
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: Install Devices for Kria SOMs and Starter Kits dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 328
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: Zynq-7000 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 22 Total archive numbers: 338
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 347
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: Zynq-7000 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 347
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: Spartan-7 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 20 Total archive numbers: 353
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 353
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: Spartan-7 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 353
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: Kintex UltraScale dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 27 Total archive numbers: 367
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: Kintex UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 28 Total archive numbers: 379
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: Artix UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 28 Total archive numbers: 383
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: Virtex UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 397
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: Virtex UltraScale+ HBM dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 34 Total archive numbers: 415
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: Virtex UltraScale+ 58G dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 21 Total archive numbers: 421
+2026-10-31 16:12:32,245 DEBUG: n.j:-1 - Module: UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 421
+2026-10-31 16:12:32,261 DEBUG: n.j:-1 - Download archive numbers: 354
+2026-10-31 16:12:32,261 DEBUG: n.j:-1 - Download archive numbers: 354
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 203 Total archive numbers: 203
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Vitis C++ dest: C:\Xilinx\Vitis_HLS\2024.1\vcxx Archive numbers in module: 8 Total archive numbers: 211
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Vitis HLS dest: C:\Xilinx\Vitis_HLS\2024.1 Archive numbers in module: 42 Total archive numbers: 253
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Adds Common Links dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 253
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: System Generator dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 1 Total archive numbers: 254
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Model Composer dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 29 Total archive numbers: 283
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 0 Total archive numbers: 283
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: DocNav dest: C:\Xilinx\DocNav Archive numbers in module: 3 Total archive numbers: 286
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Xilinx Information Center dest: C:\Xilinx\xic Archive numbers in module: 25 Total archive numbers: 311
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Install Devices for Kria SOMs and Starter Kits dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 328
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Zynq-7000 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 22 Total archive numbers: 338
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 347
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Zynq-7000 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 347
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Kintex UltraScale dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 27 Total archive numbers: 361
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Kintex UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 28 Total archive numbers: 373
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Artix UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 28 Total archive numbers: 377
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Virtex UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 391
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Virtex UltraScale+ HBM dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 34 Total archive numbers: 409
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: Virtex UltraScale+ 58G dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 21 Total archive numbers: 415
+2026-10-31 16:12:33,624 DEBUG: n.j:-1 - Module: UltraScale+ dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 415
+2026-10-31 16:12:33,634 DEBUG: n.j:-1 - Download archive numbers: 348
+2026-10-31 16:12:33,634 DEBUG: n.j:-1 - Download archive numbers: 348
+2026-10-31 16:12:41,150 DEBUG: n.j:-1 - Module: Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 203 Total archive numbers: 203
+2026-10-31 16:12:41,150 DEBUG: n.j:-1 - Module: Vitis C++ dest: C:\Xilinx\Vitis_HLS\2024.1\vcxx Archive numbers in module: 8 Total archive numbers: 211
+2026-10-31 16:12:41,150 DEBUG: n.j:-1 - Module: Vitis HLS dest: C:\Xilinx\Vitis_HLS\2024.1 Archive numbers in module: 42 Total archive numbers: 253
+2026-10-31 16:12:41,150 DEBUG: n.j:-1 - Module: Adds Common Links dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 253
+2026-10-31 16:12:41,150 DEBUG: n.j:-1 - Module: System Generator dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 1 Total archive numbers: 254
+2026-10-31 16:12:41,150 DEBUG: n.j:-1 - Module: Model Composer dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 29 Total archive numbers: 283
+2026-10-31 16:12:41,150 DEBUG: n.j:-1 - Module: Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 0 Total archive numbers: 283
+2026-10-31 16:12:41,150 DEBUG: n.j:-1 - Module: DocNav dest: C:\Xilinx\DocNav Archive numbers in module: 3 Total archive numbers: 286
+2026-10-31 16:12:41,165 DEBUG: n.j:-1 - Module: Xilinx Information Center dest: C:\Xilinx\xic Archive numbers in module: 25 Total archive numbers: 311
+2026-10-31 16:12:41,165 DEBUG: n.j:-1 - Module: Install Devices for Kria SOMs and Starter Kits dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 328
+2026-10-31 16:12:41,165 DEBUG: n.j:-1 - Module: Zynq-7000 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 22 Total archive numbers: 338
+2026-10-31 16:12:41,165 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 347
+2026-10-31 16:12:41,165 DEBUG: n.j:-1 - Module: Zynq-7000 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 347
+2026-10-31 16:12:41,165 DEBUG: n.j:-1 - Module: Kintex UltraScale dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 27 Total archive numbers: 361
+2026-10-31 16:12:41,179 DEBUG: n.j:-1 - Download archive numbers: 294
+2026-10-31 16:12:41,179 DEBUG: n.j:-1 - Download archive numbers: 294
+2026-10-31 16:12:42,578 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module UltraScale selection cannot be changed by user for the selected Edition.
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 203 Total archive numbers: 203
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: Vitis C++ dest: C:\Xilinx\Vitis_HLS\2024.1\vcxx Archive numbers in module: 8 Total archive numbers: 211
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: Vitis HLS dest: C:\Xilinx\Vitis_HLS\2024.1 Archive numbers in module: 42 Total archive numbers: 253
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: Adds Common Links dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 253
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: System Generator dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 1 Total archive numbers: 254
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: Model Composer dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 29 Total archive numbers: 283
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 0 Total archive numbers: 283
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: DocNav dest: C:\Xilinx\DocNav Archive numbers in module: 3 Total archive numbers: 286
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: Xilinx Information Center dest: C:\Xilinx\xic Archive numbers in module: 25 Total archive numbers: 311
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: Install Devices for Kria SOMs and Starter Kits dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 29 Total archive numbers: 328
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: Zynq-7000 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 22 Total archive numbers: 338
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 347
+2026-10-31 16:12:42,578 DEBUG: n.j:-1 - Module: Zynq-7000 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 347
+2026-10-31 16:12:42,592 DEBUG: n.j:-1 - Download archive numbers: 280
+2026-10-31 16:12:42,592 DEBUG: n.j:-1 - Download archive numbers: 280
+2026-10-31 16:13:49,883 DEBUG: n.j:-1 - Module: Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 203 Total archive numbers: 203
+2026-10-31 16:13:49,887 DEBUG: n.j:-1 - Module: Vitis C++ dest: C:\Xilinx\Vitis_HLS\2024.1\vcxx Archive numbers in module: 8 Total archive numbers: 211
+2026-10-31 16:13:49,887 DEBUG: n.j:-1 - Module: Vitis HLS dest: C:\Xilinx\Vitis_HLS\2024.1 Archive numbers in module: 42 Total archive numbers: 253
+2026-10-31 16:13:49,887 DEBUG: n.j:-1 - Module: Adds Common Links dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 253
+2026-10-31 16:13:49,887 DEBUG: n.j:-1 - Module: System Generator dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 1 Total archive numbers: 254
+2026-10-31 16:13:49,887 DEBUG: n.j:-1 - Module: Model Composer dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 29 Total archive numbers: 283
+2026-10-31 16:13:49,889 DEBUG: n.j:-1 - Module: Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 0 Total archive numbers: 283
+2026-10-31 16:13:49,893 DEBUG: n.j:-1 - Module: DocNav dest: C:\Xilinx\DocNav Archive numbers in module: 3 Total archive numbers: 286
+2026-10-31 16:13:49,896 DEBUG: n.j:-1 - Module: Xilinx Information Center dest: C:\Xilinx\xic Archive numbers in module: 25 Total archive numbers: 311
+2026-10-31 16:13:49,896 DEBUG: n.j:-1 - Module: Zynq-7000 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 22 Total archive numbers: 321
+2026-10-31 16:13:49,896 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 330
+2026-10-31 16:13:49,896 DEBUG: n.j:-1 - Module: Zynq-7000 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 330
+2026-10-31 16:13:49,896 DEBUG: n.j:-1 - Download archive numbers: 263
+2026-10-31 16:13:49,896 DEBUG: n.j:-1 - Download archive numbers: 263
+2026-10-31 16:14:01,081 DEBUG: com.xilinx.installer.api.e:-1 - Load EULAs, package selected: WebPACKEdition_Web
+2026-10-31 16:14:01,083 DEBUG: com.xilinx.installer.api.e:-1 - Load EULAs, package selected: WebPACKEdition_Web
+2026-10-31 16:14:53,841 DEBUG: n.j:-1 - Module: Vivado dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 203 Total archive numbers: 203
+2026-10-31 16:14:53,844 DEBUG: n.j:-1 - Module: Vitis C++ dest: C:\Xilinx\Vitis_HLS\2024.1\vcxx Archive numbers in module: 8 Total archive numbers: 211
+2026-10-31 16:14:53,844 DEBUG: n.j:-1 - Module: Vitis HLS dest: C:\Xilinx\Vitis_HLS\2024.1 Archive numbers in module: 42 Total archive numbers: 253
+2026-10-31 16:14:53,844 DEBUG: n.j:-1 - Module: Adds Common Links dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 253
+2026-10-31 16:14:53,844 DEBUG: n.j:-1 - Module: System Generator dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 1 Total archive numbers: 254
+2026-10-31 16:14:53,844 DEBUG: n.j:-1 - Module: Model Composer dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 29 Total archive numbers: 283
+2026-10-31 16:14:53,844 DEBUG: n.j:-1 - Module: Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) dest: C:\Xilinx\Model_Composer\2024.1 Archive numbers in module: 0 Total archive numbers: 283
+2026-10-31 16:14:53,844 DEBUG: n.j:-1 - Module: DocNav dest: C:\Xilinx\DocNav Archive numbers in module: 3 Total archive numbers: 286
+2026-10-31 16:14:53,844 DEBUG: n.j:-1 - Module: Xilinx Information Center dest: C:\Xilinx\xic Archive numbers in module: 25 Total archive numbers: 311
+2026-10-31 16:14:53,844 DEBUG: n.j:-1 - Module: Zynq-7000 Vivado Devices dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 22 Total archive numbers: 321
+2026-10-31 16:14:53,844 DEBUG: n.j:-1 - Module: ISE dest: C:\Xilinx\Vivado\2024.1\ids_lite\ISE Archive numbers in module: 9 Total archive numbers: 330
+2026-10-31 16:14:53,844 DEBUG: n.j:-1 - Module: Zynq-7000 dest: C:\Xilinx\Vivado\2024.1 Archive numbers in module: 0 Total archive numbers: 330
+2026-10-31 16:14:53,857 DEBUG: n.j:-1 - Download archive numbers: 263
+2026-10-31 16:14:53,862 DEBUG: n.j:-1 - Download archive numbers: 263

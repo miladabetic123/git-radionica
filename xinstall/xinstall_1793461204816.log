@@ -1,0 +1,144 @@
+2026-10-31 16:43:56,456 INFO : com.xilinx.installer.api.e:? - Log file location - C:\Users\Mila\.Xilinx\xinstall\xinstall_1793461204816.log
+2026-10-31 16:43:57,929 DEBUG: com.xilinx.installer.api.e:? - Memory usage -- Used memory: 6269 MB. Total memory: 7979 MB
+Recent cpu usage for system: 0%
+2026-10-31 16:43:57,945 DEBUG: com.xilinx.installer.api.d:? - This is a fresh installation.
+2026-10-31 16:43:57,965 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:57,969 DEBUG: com.xilinx.installer.api.e:? - Disable installation of Xilinx Information Center since a more recent version 2024.1is already installed.
+2026-10-31 16:43:57,973 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:57,977 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:57,981 DEBUG: com.xilinx.installer.api.e:? - Disable installation of Xilinx Information Center since a more recent version 2024.1is already installed.
+2026-10-31 16:43:57,985 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:57,989 DEBUG: com.xilinx.installer.api.e:? - Disable installation of Xilinx Information Center since a more recent version 2024.1is already installed.
+2026-10-31 16:43:57,992 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:57,996 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:57,998 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,004 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,010 DEBUG: com.xilinx.installer.api.e:? - Disable installation of Xilinx Information Center since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,014 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,018 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,022 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,026 DEBUG: com.xilinx.installer.api.e:? - Disable installation of Xilinx Information Center since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,030 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,035 DEBUG: com.xilinx.installer.api.e:? - Disable installation of Xilinx Information Center since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,037 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,042 DEBUG: com.xilinx.installer.api.e:? - Disable installation of Xilinx Information Center since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,046 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,050 DEBUG: com.xilinx.installer.api.e:? - Disable installation of Xilinx Information Center since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,054 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,057 DEBUG: com.xilinx.installer.api.e:? - Disable installation of Xilinx Information Center since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,057 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,057 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,057 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,057 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,072 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,072 DEBUG: com.xilinx.installer.api.e:? - Disable installation of DocNav since a more recent version 2024.1is already installed.
+2026-10-31 16:43:58,119 DEBUG: com.xilinx.installer.api.d:? - Selected Product is: Vitis
+2026-10-31 16:43:58,121 DEBUG: com.xilinx.installer.api.d:? - Selected Package is: Vitis Unified Software Platform
+2026-10-31 16:43:58,123 DEBUG: com.xilinx.installer.api.e:? - load the archive content info file C:\Users\Mila\AppData\Local\Temp\7ZipSfx.000\bin\..\data\arc.dat
+2026-10-31 16:44:01,410 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0556_2021.1_0610_2318
+2026-10-31 16:44:01,425 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0715_2021.1_0610_2318
+2026-10-31 16:44:01,425 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0557_2021.1_0610_2318
+2026-10-31 16:44:01,441 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)sdk_gnu_0003_2021.1_0610_2318
+2026-10-31 16:44:01,441 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0268_2021.1_0610_2318
+2026-10-31 16:44:01,461 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)sdk_gnu_0009_2021.1_0610_2318
+2026-10-31 16:44:01,465 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0121_2021.1_0610_2318
+2026-10-31 16:44:01,469 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0112_2021.1_0610_2318
+2026-10-31 16:44:01,473 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0223_2021.1_0610_2318
+2026-10-31 16:44:01,475 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0385_2021.1_0610_2318
+2026-10-31 16:44:01,477 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0473_2021.1_0610_2318
+2026-10-31 16:44:01,496 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0559_2021.1_0610_2318
+2026-10-31 16:44:01,498 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0464_2021.1_0610_2318
+2026-10-31 16:44:01,508 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)sdk_gnu_0027_2021.1_0610_2318
+2026-10-31 16:44:01,508 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0184_2021.1_0610_2318
+2026-10-31 16:44:01,512 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0203_2021.1_0610_2318
+2026-10-31 16:44:01,516 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)sdk_gnu_0006_2021.1_0610_2318
+2026-10-31 16:44:01,520 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0096_2021.1_0610_2318
+2026-10-31 16:44:01,526 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0592_2021.1_0610_2318
+2026-10-31 16:44:01,528 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0721_2021.1_0610_2318
+2026-10-31 16:44:01,540 DEBUG: com.xilinx.installer.api.e:? - No archive content info for archive (listed but no details)rdi_0179_2021.1_0610_2318
+2026-10-31 16:44:01,558 DEBUG: com.xilinx.installer.api.e:? - Loaded archives content file in 0 min, 3 sec
+2026-10-31 16:44:01,803 DEBUG: com.xilinx.installer.api.e:? - PAYLOAD_LOCATION_FROM_USER is not set.
+2026-10-31 16:44:01,803 DEBUG: com.xilinx.installer.api.e:? - Payload was not found in the image, C:\Users\Mila\AppData\Local\Temp\7ZipSfx.000\bin\..\payload does NOT exist.
+2026-10-31 16:44:01,803 DEBUG: com.xilinx.installer.api.e:? - Payload location could not be set at this point.
+2026-10-31 16:44:01,803 DEBUG: com.xilinx.installer.gui.q:? - Class to load: com.xilinx.installer.gui.panel.WelcomePanel, refKey: WelcomePanel_Install
+2026-10-31 16:44:01,817 DEBUG: com.xilinx.installer.gui.panel.WelcomePanel:? - Welcome panel message is: <p>We are glad you've chosen Xilinx as your platform development partner. This program can install the Xilinx products including Vitis, Vivado Design Environment, Lab Edition, Bootgen, PetaLinux, and Documentation Navigator.<p>Supported operating systems for 2021.1 are:<br><p>- Windows 10 Professional and Enterprise versions 1809, 1903, 1909 and 2004: 64-bit <br></p></p>
+</p>
+</pre><p>Note: This release requires upgrading your license server tools to the Flex 11.17.2 versions. Please confirm with your license admin that the correct version of the license server tools are installed and available, before running the tools.</p>
+<p>Note: This installation program will not install cable drivers on Linux.  This item will need to be installed separately, with administrative privileges.</p>
+<p style="color:red">To reduce installation time, we recommend that you disable any anti-virus software before continuing.</p>
+ Supported OS: Supported operating systems for 2021.1 are:<br><p>- Windows 10 Professional and Enterprise versions 1809, 1903, 1909 and 2004: 64-bit <br></p></p>
+
+2026-10-31 16:44:01,892 DEBUG: com.xilinx.installer.gui.q:? - Class to load: com.xilinx.installer.gui.panel.installtype.InstallationTypeTwoOptionsPanel, refKey: InstallationTypeWithLoginPanel_Install
+2026-10-31 16:44:02,121 DEBUG: com.xilinx.installer.gui.q:? - Class to load: com.xilinx.installer.gui.panel.packages.simple.ProductsPanel, refKey: ProductPanel_Install
+2026-10-31 16:44:02,922 DEBUG: com.xilinx.installer.gui.q:? - Class to load: com.xilinx.installer.gui.panel.packages.simple.PackagesPanel, refKey: PackagePanel_Install
+2026-10-31 16:44:03,217 DEBUG: com.xilinx.installer.gui.q:? - Class to load: com.xilinx.installer.gui.panel.packages.simple.ModulesPanel, refKey: ModulesPanel_Install
+2026-10-31 16:44:03,541 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:? - expand for moduleIDataEltDecorator [element=IDataElement [refKey=Scout_Product]]
+2026-10-31 16:44:03,542 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:? - expand for moduleIDataEltDecorator [element=IDataElement [refKey=Vivado_for_Scout]]
+2026-10-31 16:44:03,542 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:? - expand for moduleIDataEltDecorator [element=IDataElement [refKey=Vitis_HLS]]
+2026-10-31 16:44:03,543 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:? - expand for moduleIDataEltDecorator [element=IDataElement [refKey=SoCs_All_Devices_DevModule]]
+2026-10-31 16:44:03,543 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:? - expand for moduleIDataEltDecorator [element=IDataElement [refKey=7_Series_Devices_Edition_Merged]]
+2026-10-31 16:44:03,545 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:? - expand for moduleIDataEltDecorator [element=IDataElement [refKey=8_Series_Devices_Edition_Merged]]
+2026-10-31 16:44:03,545 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:? - expand for moduleIDataEltDecorator [element=IDataElement [refKey=UltraScale_Plus_All_Devices_DevModule]]
+2026-10-31 16:44:03,545 DEBUG: com.xilinx.installer.gui.panel.packages.simple.a:? - expand for moduleIDataEltDecorator [element=IDataElement [refKey=Versal_DevModule]]
+2026-10-31 16:44:03,571 DEBUG: n.j:? - Module: Vitis dest: C:\Xilinx\Vitis\2021.1 Archive numbers in module: 288 Total archive numbers: 288
+2026-10-31 16:44:03,575 DEBUG: n.j:? - Module: Vivado dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 256 Total archive numbers: 544
+2026-10-31 16:44:03,575 DEBUG: n.j:? - Module: Vitis HLS dest: C:\Xilinx\Vitis_HLS\2021.1 Archive numbers in module: 77 Total archive numbers: 621
+2026-10-31 16:44:03,575 DEBUG: n.j:? - Module: Adds Common Links dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 621
+2026-10-31 16:44:03,577 DEBUG: n.j:? - Module: Vitis Unified Software Platform dest: C:\Xilinx\Vitis\2021.1 Archive numbers in module: 0 Total archive numbers: 621
+2026-10-31 16:44:03,577 DEBUG: n.j:? - Module: System Generator dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 1 Total archive numbers: 622
+2026-10-31 16:44:03,581 DEBUG: n.j:? - Module: Model Composer dest: C:\Xilinx\Model_Composer\2021.1 Archive numbers in module: 29 Total archive numbers: 651
+2026-10-31 16:44:03,583 DEBUG: n.j:? - Module: Vitis Model Composer(Xilinx Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) dest: C:\Xilinx\Model_Composer\2021.1 Archive numbers in module: 0 Total archive numbers: 651
+2026-10-31 16:44:03,585 DEBUG: n.j:? - Module: Install devices for Alveo and Xilinx edge acceleration platforms dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 154 Total archive numbers: 733
+2026-10-31 16:44:03,585 DEBUG: n.j:? - Module: Zynq-7000 Vivado Devices dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 89 Total archive numbers: 740
+2026-10-31 16:44:03,585 DEBUG: n.j:? - Module: ISE dest: C:\Xilinx\Vivado\2021.1\ids_lite\ISE Archive numbers in module: 13 Total archive numbers: 753
+2026-10-31 16:44:03,587 DEBUG: n.j:? - Module: Zynq-7000 dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 753
+2026-10-31 16:44:03,587 DEBUG: n.j:? - Module: Zynq UltraScale+ MPSoC dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 140 Total archive numbers: 797
+2026-10-31 16:44:03,589 DEBUG: n.j:? - Module: Zynq UltraScale+ RFSoC dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 98 Total archive numbers: 815
+2026-10-31 16:44:03,589 DEBUG: n.j:? - Module: SoCs dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 815
+2026-10-31 16:44:03,591 DEBUG: n.j:? - Module: Artix-7 Vivado dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 83 Total archive numbers: 823
+2026-10-31 16:44:03,591 DEBUG: n.j:? - Module: ISE dest: C:\Xilinx\Vivado\2021.1\ids_lite\ISE Archive numbers in module: 13 Total archive numbers: 823
+2026-10-31 16:44:03,591 DEBUG: n.j:? - Module: Artix-7 dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 823
+2026-10-31 16:44:03,595 DEBUG: n.j:? - Module: Kintex-7 Vivado Devices dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 82 Total archive numbers: 830
+2026-10-31 16:44:03,597 DEBUG: n.j:? - Module: ISE dest: C:\Xilinx\Vivado\2021.1\ids_lite\ISE Archive numbers in module: 13 Total archive numbers: 830
+2026-10-31 16:44:03,599 DEBUG: n.j:? - Module: Kintex-7 dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 830
+2026-10-31 16:44:03,599 DEBUG: n.j:? - Module: Spartan-7 Vivado Devices dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 81 Total archive numbers: 834
+2026-10-31 16:44:03,601 DEBUG: n.j:? - Module: ISE dest: C:\Xilinx\Vivado\2021.1\ids_lite\ISE Archive numbers in module: 13 Total archive numbers: 834
+2026-10-31 16:44:03,601 DEBUG: n.j:? - Module: Spartan-7 dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 834
+2026-10-31 16:44:03,601 DEBUG: n.j:? - Module: Virtex-7 Vivado Devices dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 84 Total archive numbers: 843
+2026-10-31 16:44:03,601 DEBUG: n.j:? - Module: ISE dest: C:\Xilinx\Vivado\2021.1\ids_lite\ISE Archive numbers in module: 13 Total archive numbers: 843
+2026-10-31 16:44:03,601 DEBUG: n.j:? - Module: Virtex-7 dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 843
+2026-10-31 16:44:03,604 DEBUG: n.j:? - Module: 7 Series dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 843
+2026-10-31 16:44:03,604 DEBUG: n.j:? - Module: Kintex UltraScale dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 97 Total archive numbers: 858
+2026-10-31 16:44:03,604 DEBUG: n.j:? - Module: Virtex UltraScale dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 85 Total archive numbers: 867
+2026-10-31 16:44:03,604 DEBUG: n.j:? - Module: UltraScale dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 867
+2026-10-31 16:44:03,606 DEBUG: n.j:? - Module: Kintex UltraScale+ dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 100 Total archive numbers: 889
+2026-10-31 16:44:03,606 DEBUG: n.j:? - Module: Virtex UltraScale+ dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 119 Total archive numbers: 910
+2026-10-31 16:44:03,608 DEBUG: n.j:? - Module: Virtex UltraScale+ HBM dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 109 Total archive numbers: 927
+2026-10-31 16:44:03,608 DEBUG: n.j:? - Module: Virtex UltraScale+ 58G dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 90 Total archive numbers: 939
+2026-10-31 16:44:03,608 DEBUG: n.j:? - Module: UltraScale+ dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 939
+2026-10-31 16:44:03,608 DEBUG: n.j:? - Module: Versal AI Core Devices dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 77 Total archive numbers: 939
+2026-10-31 16:44:03,611 DEBUG: n.j:? - Module: Cardano for Vitis dest: C:\Xilinx\Vitis\2021.1\aietools Archive numbers in module: 112 Total archive numbers: 1051
+2026-10-31 16:44:03,613 DEBUG: n.j:? - Module: Versal AI Core Series dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 1051
+2026-10-31 16:44:03,615 DEBUG: n.j:? - Module: Versal Prime Series dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 77 Total archive numbers: 1053
+2026-10-31 16:44:03,615 DEBUG: n.j:? - Module: Versal ACAP dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 1053
+2026-10-31 16:44:03,617 DEBUG: n.j:? - Module: Devices for Custom Platforms dest: C:\Xilinx\Vivado\2021.1 Archive numbers in module: 0 Total archive numbers: 1053
+2026-10-31 16:44:03,649 DEBUG: n.j:? - Download archive numbers: 620
+2026-10-31 16:44:03,655 DEBUG: n.j:? - Download archive numbers: 620
+2026-10-31 16:44:03,676 DEBUG: com.xilinx.installer.gui.q:? - Class to load: com.xilinx.installer.gui.panel.eula.EULAsPanel, refKey: EULAPanel_Install
+2026-10-31 16:44:03,684 DEBUG: com.xilinx.installer.gui.q:? - Class to load: com.xilinx.installer.gui.panel.destination.DestinationPanel, refKey: DestinationPanel_Install
+2026-10-31 16:44:03,761 DEBUG: com.xilinx.installer.gui.q:? - Class to load: com.xilinx.installer.gui.panel.summary.SummaryPanel, refKey: SummaryPanel_Install
+2026-10-31 16:44:03,770 DEBUG: com.xilinx.installer.gui.q:? - Class to load: com.xilinx.installer.gui.panel.progress.ModernProgressPanel, refKey: ProgressPanel_Install
+2026-10-31 16:44:03,858 DEBUG: com.xilinx.installer.gui.InstallerGUI:? - Selected product: VitisProd package selected: Scout_Edition Hide Package Panel: true
+2026-10-31 16:44:04,126 INFO : com.xilinx.installer.gui.G:? - Started in: 235 Sec
+2026-10-31 16:44:04,575 DEBUG: j.b:? - Could not auto detect proxy settings
+2026-10-31 16:44:04,582 DEBUG: j.b:? - XILINX_URL is set to  https://www.xilinx.com/direct/swhelp
+2026-10-31 16:44:04,588 DEBUG: j.b:? - Will download https://www.xilinx.com/direct/swhelp/installClientInfo.dat
+2026-10-31 16:44:04,588 DEBUG: j.l:? - Download to C:\Users\Mila\AppData\Local\Temp\1793461444578\installClientInfo.dat
+2026-10-31 16:44:04,591 DEBUG: j.l:? - File not exists or incomplete file C:\Users\Mila\AppData\Local\Temp\1793461444578\installClientInfo.dat,  deleting and starting download from scratch.
+2026-10-31 16:44:04,593 DEBUG: j.l:? - https download: https://www.xilinx.com/direct/swhelp/installClientInfo.dat
+2026-10-31 16:44:07,144 DEBUG: j.l:? - Successfully downloaded https://www.xilinx.com/direct/swhelp/installClientInfo.dat. Downloaded 1375 bytes, elapsedTime: 0:0:0:0
+2026-10-31 16:44:07,147 INFO : j.b:? - Internet connection validated, can connect to internet.
+2026-10-31 16:44:07,147 DEBUG: j.b:? - Loading install client info from: C:\Users\Mila\AppData\Local\Temp\1793461444578\installClientInfo.dat
+2026-10-31 16:46:02,666 ERROR: com.xilinx.installer.gui.panel.installtype.InstallationTypeTwoOptionsPanel:? - The install web client version 2021.1 is no longer valid for Xilinx SW SuiteVIVADO
+2026-10-31 16:46:32,114 ERROR: com.xilinx.installer.gui.panel.installtype.InstallationTypeTwoOptionsPanel:? - The install web client version 2021.1 is no longer valid for Xilinx SW SuiteVIVADO
+2026-10-31 16:46:49,221 ERROR: com.xilinx.installer.gui.panel.installtype.InstallationTypeTwoOptionsPanel:? - The install web client version 2021.1 is no longer valid for Xilinx SW SuiteVIVADO

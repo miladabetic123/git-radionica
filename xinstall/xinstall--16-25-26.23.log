@@ -1,0 +1,98 @@
+2026-10-31 16:25:31,603 DEBUG: i.m:-1 - data\dynamic_resource_bundle.properties, does not exist
+2026-10-31 16:25:31,651 DEBUG: com.xilinx.installer.data.IDataManager:-1 - Checking to see if Serialized IDATA_LOCATION_FROM_USER is set.
+2026-10-31 16:25:31,651 DEBUG: com.xilinx.installer.data.IDataManager:-1 - Serialized idata file found, C:\Xilinx\.xinstall\Vivado_2024.1\bin\..\data\idata.ser.z
+2026-10-31 16:25:32,641 DEBUG: com.xilinx.installer.data.IDataManager:-1 - deserialized file: C:\Xilinx\.xinstall\Vivado_2024.1\bin\..\data\idata.ser.z in 0 min, 0 sec
+2026-10-31 16:25:32,652 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:25:32,654 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:25:32,654 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:25:32,654 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:25:32,654 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:25:32,654 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:25:32,660 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:25:32,662 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:25:32,662 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:25:32,662 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:25:32,662 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:25:32,662 DEBUG: com.xilinx.installer.data.IDataEltDecorator:-1 - Module Engineering Sample Devices selection cannot be changed by user for the selected Edition.
+2026-10-31 16:25:32,664 DEBUG: com.xilinx.installer.data.IDataManager:-1 - Adjusted idata file: C:\Xilinx\.xinstall\Vivado_2024.1\bin\..\data\idata.ser.z in 29891005 min, 31 sec
+2026-10-31 16:25:32,667 DEBUG: com.xilinx.installer.data.postInst.a:-1 - Not a fresh installation. Upgrade installation. installation data file found, C:\Xilinx\.xinstall\Vivado_2024.1\bin\..\data\instRecord.dat
+2026-10-31 16:25:33,033 DEBUG: com.xilinx.installer.utils.FileUtilities:-1 - The UNC path for: C:\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\.. is: C:\\Users\Mila\AppData\Local\Temp\XlnxSfxC3F898F2\bin\\..
+2026-10-31 16:25:33,159 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Install Devices for Kria SOMs and Starter Kits key:Xilinx_Kria_Som
+2026-10-31 16:25:33,175 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Zynq-7000 Vivado Devices key:Zynq_7000_WP_VivadoDevices
+2026-10-31 16:25:33,175 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,175 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Zynq-7000 key:Zynq_7000_WP_Module
+2026-10-31 16:25:33,186 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,191 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,196 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,198 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Kintex UltraScale key:Kintex_WPUltraScale
+2026-10-31 16:25:33,204 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Kintex UltraScale+ key:Kintex_UltraScale_Plus_WP
+2026-10-31 16:25:33,204 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Artix UltraScale+ key:Artix_UltraScale_Plus_WP
+2026-10-31 16:25:33,204 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Virtex UltraScale+ key:Virtex_UltraScale_Plus_WP
+2026-10-31 16:25:33,206 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Virtex UltraScale+ HBM key:Virtex_UltraScale_Plus_HBM_WP
+2026-10-31 16:25:33,208 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Virtex UltraScale+ 58G key:Virtex_UltraScale_Plus_58G_WP
+2026-10-31 16:25:33,208 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:UltraScale+ key:UltraScale_Plus_WP_DevModule
+2026-10-31 16:25:33,208 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Vivado key:VivadoWP
+2026-10-31 16:25:33,208 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Vitis C++ key:VitisCxx_sw
+2026-10-31 16:25:33,223 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Vitis HLS key:Vitis_HLS
+2026-10-31 16:25:33,224 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Adds Common Links key:Common_Links
+2026-10-31 16:25:33,224 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:System Generator key:System_Generator
+2026-10-31 16:25:33,224 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Model Composer key:Model_Composer_Product
+2026-10-31 16:25:33,224 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) key:ModelComposer_and_SysGen_Module
+2026-10-31 16:25:33,234 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:DocNav key:DocNav_MODULE
+2026-10-31 16:25:33,234 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Xilinx Information Center key:XiC_MODULE
+2026-10-31 16:25:33,234 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Install Devices for Kria SOMs and Starter Kits key:Xilinx_Kria_Som
+2026-10-31 16:25:33,234 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Zynq-7000 Vivado Devices key:Zynq_7000_WP_VivadoDevices
+2026-10-31 16:25:33,239 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,239 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Zynq-7000 key:Zynq_7000_WP_Module
+2026-10-31 16:25:33,244 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,244 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,246 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,248 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,248 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Kintex UltraScale key:Kintex_WPUltraScale
+2026-10-31 16:25:33,250 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Kintex UltraScale+ key:Kintex_UltraScale_Plus_WP
+2026-10-31 16:25:33,250 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Artix UltraScale+ key:Artix_UltraScale_Plus_WP
+2026-10-31 16:25:33,250 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Virtex UltraScale+ key:Virtex_UltraScale_Plus_WP
+2026-10-31 16:25:33,252 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Virtex UltraScale+ HBM key:Virtex_UltraScale_Plus_HBM_WP
+2026-10-31 16:25:33,252 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Virtex UltraScale+ 58G key:Virtex_UltraScale_Plus_58G_WP
+2026-10-31 16:25:33,252 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:UltraScale+ key:UltraScale_Plus_WP_DevModule
+2026-10-31 16:25:33,263 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Vivado key:VivadoWP
+2026-10-31 16:25:33,270 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Vitis C++ key:VitisCxx_sw
+2026-10-31 16:25:33,270 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Vitis HLS key:Vitis_HLS
+2026-10-31 16:25:33,271 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Adds Common Links key:Common_Links
+2026-10-31 16:25:33,271 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:System Generator key:System_Generator
+2026-10-31 16:25:33,271 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Model Composer key:Model_Composer_Product
+2026-10-31 16:25:33,273 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) key:ModelComposer_and_SysGen_Module
+2026-10-31 16:25:33,275 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:DocNav key:DocNav_MODULE
+2026-10-31 16:25:33,275 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Xilinx Information Center key:XiC_MODULE
+2026-10-31 16:25:33,279 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Install Devices for Kria SOMs and Starter Kits key:Xilinx_Kria_Som
+2026-10-31 16:25:33,279 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Zynq-7000 Vivado Devices key:Zynq_7000_WP_VivadoDevices
+2026-10-31 16:25:33,279 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,281 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Zynq-7000 key:Zynq_7000_WP_Module
+2026-10-31 16:25:33,281 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,281 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,286 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,288 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:ISE key:ISEWebPACKlite
+2026-10-31 16:25:33,288 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Kintex UltraScale key:Kintex_WPUltraScale
+2026-10-31 16:25:33,290 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Kintex UltraScale+ key:Kintex_UltraScale_Plus_WP
+2026-10-31 16:25:33,290 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Artix UltraScale+ key:Artix_UltraScale_Plus_WP
+2026-10-31 16:25:33,290 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Virtex UltraScale+ key:Virtex_UltraScale_Plus_WP
+2026-10-31 16:25:33,293 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Virtex UltraScale+ HBM key:Virtex_UltraScale_Plus_HBM_WP
+2026-10-31 16:25:33,293 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Virtex UltraScale+ 58G key:Virtex_UltraScale_Plus_58G_WP
+2026-10-31 16:25:33,295 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:UltraScale+ key:UltraScale_Plus_WP_DevModule
+2026-10-31 16:25:33,308 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module with same name already installed, name:Vivado key:VivadoWP
+2026-10-31 16:25:33,308 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Vitis C++ key:VitisCxx_sw
+2026-10-31 16:25:33,308 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Vitis HLS key:Vitis_HLS
+2026-10-31 16:25:33,310 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Adds Common Links key:Common_Links
+2026-10-31 16:25:33,310 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:System Generator key:System_Generator
+2026-10-31 16:25:33,310 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Model Composer key:Model_Composer_Product
+2026-10-31 16:25:33,310 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Vitis Model Composer(Toolbox for MATLAB and Simulink. Includes the functionality of System Generator for DSP) key:ModelComposer_and_SysGen_Module
+2026-10-31 16:25:33,312 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:DocNav key:DocNav_MODULE
+2026-10-31 16:25:33,314 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Xilinx Information Center key:XiC_MODULE
+2026-10-31 16:25:33,316 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:DocNav key:DocNav_MODULE
+2026-10-31 16:25:33,318 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:DocNav key:DocNav_MODULE
+2026-10-31 16:25:33,320 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:Xilinx Information Center key:XiC_MODULE
+2026-10-31 16:25:33,334 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - Module already installed name:DocNav key:DocNav_MODULE
+2026-10-31 16:25:33,334 DEBUG: com.xilinx.installer.data.postInst.InstallationRecord:-1 - installed Edition is:Vivado ML Standard refKey: WebPACKEdition_Web
+2026-10-31 16:25:33,652 DEBUG: com.xilinx.installer.gui.q:-1 - Class to load: com.xilinx.installer.gui.panel.summary.UninstallerSummaryPanel, refKey: UninstallSummaryPanel
+2026-10-31 16:25:33,700 DEBUG: com.xilinx.installer.gui.q:-1 - Class to load: com.xilinx.installer.gui.panel.progress.UninstallProgressPanel, refKey: UninstallProgressPanel
+2026-10-31 16:25:33,797 INFO : com.xilinx.installer.gui.G:-1 - Started in: 2 Sec

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<notificationRegistries>
+    <notification buildVersion="2026.1.1_0904_0832" date="2026-09-09T10:40:29.063+02:00" name="Vivado and Vitis 2026.1.1 Available for Download" notificationID="486" type="NEW_SW_NOTIFICATION_E" version="2026.1.1">
+        <appliesToEdition>DocNav_PCKG</appliesToEdition>
+        <appliesToEdition>Vitis_Edition_UpgradeMode</appliesToEdition>
+        <appliesToEdition>PDM_Edition</appliesToEdition>
+        <appliesToEdition>Vivado_Lab</appliesToEdition>
+        <appliesToEdition>VivadoMLEnterpriseEdition</appliesToEdition>
+        <appliesToEdition>OP_Alibaba</appliesToEdition>
+        <appliesToEdition>Vitis_SDK_Edition</appliesToEdition>
+        <appliesToEdition>BootGen_Edition</appliesToEdition>
+        <appliesToEdition>OP_Amazon_Ingest</appliesToEdition>
+        <appliesToEdition>HW_Server_Edition</appliesToEdition>
+        <appliesToEdition>Vitis_Edition</appliesToEdition>
+        <appliesToEdition>OP_Amazon</appliesToEdition>
+        <appliesToEdition>XiC_PCKG</appliesToEdition>
+        <appliesToEdition>DocNav_PCKG</appliesToEdition>
+        <appliesToEdition>OP_Tencent</appliesToEdition>
+        <appliesToVersion>2026.1.1</appliesToVersion>
+        <desc>
+      
+&lt;html&gt;
+  &lt;div style="width: 340px; text-justification: auto;"&gt;
+    Vivado 2026.1.1 supports the following devices: 
+    &lt;ul&gt;          
+      &lt;li&gt;&lt;b&gt;Versal™ Premium Series Gen 2:​​​&lt;/b&gt;&lt;/li&gt;  
+      &lt;ul&gt;
+        &lt;li&gt;XC2VP3402, XC2VP3502, XC2VP3602 with new package VSVC3340; Speed Grades -1LHP, -1LMP, -1LP, -1MP, -2LHP, -2LMP, -2LP, -2MHP, -2MP, -3HP.&lt;/li&gt;        
+      &lt;/ul&gt;
+      &lt;li&gt;&lt;b&gt;Versal™ AI Edge Series Gen 2:​&lt;/b&gt;&lt;/li&gt;
+      &lt;ul&gt;
+        &lt;li&gt;XC2VE3304 with new packages SFVA1089, SSVA1440; Speed Grades -1LHP, -1LP, -1LXHP, -1LXP, -2LHP, -2LP.​&lt;/li&gt;       
+        &lt;li&gt;XC2VE3358 with new packages SFVA1089, SFVA1440, SSVA1440; Speed Grades -1LHP, -1LP, -1LXHP, -1LXP, -2LHP, -2LP.&lt;/li&gt;        
+        &lt;li&gt;XC2VE3504 with new packages SSVA1440, SSVA2112; Speed Grades -2LLHI, -2LLI.​&lt;/li&gt;
+        &lt;li&gt;XC2VE3558 with new packages SBVA1440, SFVA1440, SSVA1440, SSVA2112, SSVA2397; Speed Grades -2LLHI, -2LLI.​&lt;/li&gt;      
+      &lt;/ul&gt;
+      &lt;li&gt;&lt;b&gt;Versal™ Prime Series Gen 2:&lt;/b&gt;&lt;/li&gt;
+      &lt;ul&gt;
+        &lt;li&gt;XC2VM3558 with new packages SSVA1440, SSVA2112; Speed Grades -2LLHI, -2LLI.&lt;/li&gt;        
+        &lt;li&gt;XC2VM3654 with new packages SFVA1221, SFVB1440, SSVA2112; Speed Grades -1LHP, -1LP, -1MP, -2LHP, -2LLHI, -2LLI, -2LP, -2MP.&lt;/li&gt;
+      &lt;/ul&gt;
+      &lt;li&gt;&lt;b&gt;Versal™ RF:&lt;/b&gt;​​&lt;/li&gt;     
+      &lt;ul&gt;
+        &lt;li&gt;XCVR1602, XCVR1652 with new packages VSVA2488, VSVG1596; Speed Grades -1LHP, -1LP, -1MP, -2HP, -2LLI, -2LP, -2MP.&lt;/li&gt;        
+      &lt;/ul&gt;
+      &lt;li&gt;&lt;b&gt;Spartan™ UltraScale+:&lt;/b&gt;​​&lt;/li&gt;     
+      &lt;ul&gt;
+        &lt;li&gt;XCSU150P with new packages NBVA1089, SBVA1024, SBVF784, SBVF900, SBVG784, Speed Grades -1E, -1I, -1LI, -1LV, -2E, -2I.&lt;/li&gt;
+        &lt;li&gt;XCSU200P with new packages NBVA1089, SBVA1024, SBVF784, SBVF900, SBVG784, Speed Grades -1LV.&lt;/li&gt;        
+      &lt;/ul&gt;      
+    &lt;/ul&gt;
+    &lt;br&gt;&lt;b&gt;Note: &lt;/b&gt;Vivado Basic tier license does not support minor releases (for example, 2026.1.1). Hence consider your license before deciding which release to download and install. For more details on which license supports what release, Visit the &lt;a href="https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vivado/vivado-licensing-options.html"&gt;Vivado Licensing&lt;/a&gt; page.
+  &lt;/div&gt;
+&lt;/html&gt;
+
+    </desc>
+        <dismissed>false</dismissed>
+        <infoUrl>http://www.xilinx.com/products</infoUrl>
+        <fileToDownlaod numberOfFiles="0" refKey="FPGAs_AdaptiveSoCs_Unified_SDI_2026.1.1_0904_0832_Win64" size="244652429" unCompressedSize="0">
+            <md5Checksum>5e277e9c1d4fc67f5316399b80985e12</md5Checksum>
+            <platform>WIN64</platform>
+            <symLink>false</symLink>
+        </fileToDownlaod>
+        <fileToDownlaod numberOfFiles="0" refKey="FPGAs_AdaptiveSoCs_Unified_SDI_2026.1.1_0904_0832_Lin64" size="363538224" unCompressedSize="0">
+            <md5Checksum>b613da299813b0292a4cc0e0b0bbf4b8</md5Checksum>
+            <platform>LIN64</platform>
+            <symLink>false</symLink>
+        </fileToDownlaod>
+        <read>false</read>
+    </notification>
+    <notification date="2024-09-11T12:04:14.887+02:00" name="Vivado 2024.1.2 is now available" notificationID="471" type="UPDATE_NOTIFICATION_E" version="2024.1.2">
+        <appliesToBuildVersion>2024.1.1_0614_1525</appliesToBuildVersion>
+        <appliesToBuildVersion>2024.1_0522_2023</appliesToBuildVersion>
+        <appliesToEdition>WebPACKEdition_Web</appliesToEdition>
+        <appliesToEdition>Scout_Edition</appliesToEdition>
+        <appliesToEdition>Scout_Edition_Web</appliesToEdition>
+        <appliesToEdition>VivadoDesignEdition_Web</appliesToEdition>
+        <appliesToVersion>2024.1.1</appliesToVersion>
+        <appliesToVersion>2024.1</appliesToVersion>
+        <desc>
+      
+&lt;html&gt;
+  &lt;div style="width: 340px; text-justification: auto;"&gt;
+    Download Vivado 2024.1.2 with support for the following Versal AI Edge and Versal Prime devices: 
+    &lt;ul&gt; 
+        &lt;li&gt;XQVE2302 (speed grades -1LHP, -1LP, -1MM, -1MP, -2MP)&lt;/li&gt;
+        &lt;li&gt;XQVM1102 (speed grades -1LHP, -1LP, -1MM, -1MP, -2MP)&lt;/li&gt;
+        &lt;li&gt;XQVE2102 (speed grades -1LHP, -1LP, -1MM, -1MP, -2MP)&lt;/li&gt;
+    &lt;/ul&gt;    
+    For customers using these devices, AMD recommends installing Vivado 2024.1.2. For other devices, please continue to use Vivado ML 2024.1 or 2024.1.1.
+    &lt;br&gt;&lt;br&gt;&lt;b&gt;This is a common updater. You do not need to re-run it for Vivado if you have already run it for Vitis and vice versa.&lt;/b&gt;   
+    &lt;br&gt;&lt;br&gt;&lt;span style="color:red"&gt;&lt;b&gt;Note:&lt;/b&gt;&lt;/span&gt; In some corporate or proxy environments, the updater might fail to download necessary files due to PKIX or similar errors. 
+    For more information in these situations, please consult the following link:&lt;br&gt;
+    &lt;a href="https://support.xilinx.com/s/article/000036593?language=en_US"&gt;Install - Updater Can Fail in Corporate or Proxy Environments&lt;/a&gt;.&lt;br&gt;
+    https://support.xilinx.com/s/article/000036593?language=en_US
+  &lt;/div&gt;
+&lt;/html&gt;
+
+    </desc>
+        <dismissed>false</dismissed>
+        <infoUrl>http://www.xilinx.com/products</infoUrl>
+        <fileToDownlaod numberOfFiles="0" refKey="xinstaller_Vivado_Vitis_Update_2024.1.2_0906_0624_1" size="23648943" unCompressedSize="0">
+            <md5Checksum>6dd0ccadc1a8e538eb2a64e3a2ab4741</md5Checksum>
+            <platform>WIN64</platform>
+            <platform>LIN32</platform>
+            <platform>LIN64</platform>
+            <platform>WIN32</platform>
+            <symLink>false</symLink>
+        </fileToDownlaod>
+        <read>false</read>
+    </notification>
+</notificationRegistries>
